@@ -1,0 +1,2622 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Opera Schedules//Palermo//DE
+X-WR-CALNAME:Teatro Massimo Palermo – Opern
+BEGIN:VEVENT
+SUMMARY:Samson et Dalila – Teatro Massimo Palermo
+DTSTART:20261122T170000Z
+DTEND:20261122T194500Z
+DTSTAMP:20261226T223820Z
+UID:samson-et-dalila-2026-11-22T18:00:00+01:00@palermo-opera
+DESCRIPTION:Turno Prime\n 22\, 25\, 26\, 27\, 28\, 29 novembre 2026 – Sa
+ la Grande Samson et Dalila\nMusiche di · Camille Saint-Saëns Opéra in t
+ re atti e quattro quadri\nDirettore · Emmanuel Villaume Allestimento di p
+ roprietà del Tbilisi Opera and Ballet State Theatre\nRegia · ripresa da 
+ Zaza Agladze Adattamento della scenografia Enrico Fontana e Giuseppe Carad
+ ente Luci Stefano Gorreri Coreografia Jean Louis Grinda ripresa da Nino Oc
+ hiauri Produzione originale del Teatro dell’Opéra de Monte-Carlo:\nRegi
+ a · Jean-Louis Grinda Scene e costumi Agostino Arrivabene assistito da Fr
+ ançoise Raybaud Luci Laurent Castaingt Coreografia Eugénie Andrin Video 
+ designer BK France con la collaborazione di Demosart S.r.l. per la fornitu
+ ra del team creativo Durata 2 ore e 45 minuti\, incluso un intervallo alla
+  fine del secondo atto Black Friday Cast\nPersonaggi e interpreti · Dalil
+ a Varduhi Abrahamyan (22\, 25\, 27\, 29) / Natalia Kutateladze (26\, 28) S
+ amson Martin Muehle (22\, 25\, 27\, 29) / Sergei Polyakov (26\, 28) Le gra
+ nd prêtre Fabian Veloz (22\, 25\, 27\, 29) / Alexander Aliev (26\, 28) Ab
+ imélech Dmitry Belosselskiy Un vieillard hébreu Vittorio De Campo Un mes
+ sager philistin Alfonso Zambuto Premier philistin Samuele Di Leo Deuxième
+  philistin Diego Savini Orchestra\, Coro e Corpo di ballo del Teatro Massi
+ mo Maestro del Coro Salvatore Punturo\nDirettore · del Corpo di ballo Jea
+ n-Sébastien Colau Black Friday Dal 23 al 30 novembre si può usufruire di
+  una promozione speciale per le recite del 27 e 28 novembre : la riduzione
+  del 50% su tutti i settori e senza costi di prevendita\, fino a un massim
+ o di 2 biglietti a persona . Acquista online Scopri le altre offerte Black
+  Friday del Teatro Massimo Biglietti In vendita dal 31 ottobre 2026 [ Prez
+ zi e info biglietti ] Scarica l'argomento Galleria Cast Dalila Varduhi Abr
+ ahamyan In scena 22\, 25\, 27\, 29 Dalila Natalia Kutateladze In scena 26
+ \, 28 Samson Martin Muehle In scena 22\, 25\, 27\, 29 Samson Sergey Polyak
+ ov In scena 26\, 28 Le grand prêtre Fabian Veloz In scena 22\, 25\, 27\, 
+ 29 Le grand prêtre Alexander Aliev In scena 26\, 28 Abimélech Dmitry Bel
+ osselskiy Un vieillard hébreu Vittorio De Campo Un messager philistin Alf
+ onso Zambuto Premier Philistin Samuele Di Leo Deuxième Philistin Diego Sa
+ vini La locandina Date Date 22 Novembre 18:00 Turno Prime 25 Novembre 19:0
+ 0 Turno B 26 Novembre 18:30 Turno Opera 27 Novembre 19:00 Turno C 28 Novem
+ bre 20:00 Turno F 29 Novembre 17:30 Turno D\nhttps://www.teatromassimo.it/
+ event/samson-et-dalila/
+LOCATION:Teatro Massimo\, Piazza Verdi\, Palermo\, Italia
+URL:https://www.teatromassimo.it/event/samson-et-dalila/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Samson et Dalila
+TRIGGER;VALUE=DATE-TIME:20260822T160000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Samson et Dalila
+TRIGGER;VALUE=DATE-TIME:20261022T160000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Samson et Dalila
+TRIGGER;VALUE=DATE-TIME:20261115T170000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Samson et Dalila
+TRIGGER;VALUE=DATE-TIME:20261121T170000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Samson et Dalila – Teatro Massimo Palermo
+DTSTART:20261125T180000Z
+DTEND:20261125T204500Z
+DTSTAMP:20261226T223820Z
+UID:samson-et-dalila-2026-11-25T19:00:00+01:00@palermo-opera
+DESCRIPTION:Turno B\n 22\, 25\, 26\, 27\, 28\, 29 novembre 2026 – Sala G
+ rande Samson et Dalila\nMusiche di · Camille Saint-Saëns Opéra in tre a
+ tti e quattro quadri\nDirettore · Emmanuel Villaume Allestimento di propr
+ ietà del Tbilisi Opera and Ballet State Theatre\nRegia · ripresa da Zaza
+  Agladze Adattamento della scenografia Enrico Fontana e Giuseppe Caradente
+  Luci Stefano Gorreri Coreografia Jean Louis Grinda ripresa da Nino Ochiau
+ ri Produzione originale del Teatro dell’Opéra de Monte-Carlo:\nRegia ·
+  Jean-Louis Grinda Scene e costumi Agostino Arrivabene assistito da Franç
+ oise Raybaud Luci Laurent Castaingt Coreografia Eugénie Andrin Video desi
+ gner BK France con la collaborazione di Demosart S.r.l. per la fornitura d
+ el team creativo Durata 2 ore e 45 minuti\, incluso un intervallo alla fin
+ e del secondo atto Black Friday Cast\nPersonaggi e interpreti · Dalila Va
+ rduhi Abrahamyan (22\, 25\, 27\, 29) / Natalia Kutateladze (26\, 28) Samso
+ n Martin Muehle (22\, 25\, 27\, 29) / Sergei Polyakov (26\, 28) Le grand p
+ rêtre Fabian Veloz (22\, 25\, 27\, 29) / Alexander Aliev (26\, 28) Abimé
+ lech Dmitry Belosselskiy Un vieillard hébreu Vittorio De Campo Un message
+ r philistin Alfonso Zambuto Premier philistin Samuele Di Leo Deuxième phi
+ listin Diego Savini Orchestra\, Coro e Corpo di ballo del Teatro Massimo M
+ aestro del Coro Salvatore Punturo\nDirettore · del Corpo di ballo Jean-S
+ ébastien Colau Black Friday Dal 23 al 30 novembre si può usufruire di un
+ a promozione speciale per le recite del 27 e 28 novembre : la riduzione de
+ l 50% su tutti i settori e senza costi di prevendita\, fino a un massimo d
+ i 2 biglietti a persona . Acquista online Scopri le altre offerte Black Fr
+ iday del Teatro Massimo Biglietti In vendita dal 31 ottobre 2026 [ Prezzi 
+ e info biglietti ] Scarica l'argomento Galleria Cast Dalila Varduhi Abraha
+ myan In scena 22\, 25\, 27\, 29 Dalila Natalia Kutateladze In scena 26\, 2
+ 8 Samson Martin Muehle In scena 22\, 25\, 27\, 29 Samson Sergey Polyakov I
+ n scena 26\, 28 Le grand prêtre Fabian Veloz In scena 22\, 25\, 27\, 29 L
+ e grand prêtre Alexander Aliev In scena 26\, 28 Abimélech Dmitry Belosse
+ lskiy Un vieillard hébreu Vittorio De Campo Un messager philistin Alfonso
+  Zambuto Premier Philistin Samuele Di Leo Deuxième Philistin Diego Savini
+  La locandina Date Date 22 Novembre 18:00 Turno Prime 25 Novembre 19:00 Tu
+ rno B 26 Novembre 18:30 Turno Opera 27 Novembre 19:00 Turno C 28 Novembre 
+ 20:00 Turno F 29 Novembre 17:30 Turno D\nhttps://www.teatromassimo.it/even
+ t/samson-et-dalila/
+LOCATION:Teatro Massimo\, Piazza Verdi\, Palermo\, Italia
+URL:https://www.teatromassimo.it/event/samson-et-dalila/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Samson et Dalila
+TRIGGER;VALUE=DATE-TIME:20260825T170000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Samson et Dalila
+TRIGGER;VALUE=DATE-TIME:20261025T180000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Samson et Dalila
+TRIGGER;VALUE=DATE-TIME:20261118T180000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Samson et Dalila
+TRIGGER;VALUE=DATE-TIME:20261124T180000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Samson et Dalila – Teatro Massimo Palermo
+DTSTART:20261126T173000Z
+DTEND:20261126T201500Z
+DTSTAMP:20261226T223820Z
+UID:samson-et-dalila-2026-11-26T18:30:00+01:00@palermo-opera
+DESCRIPTION:Turno Opera\n 22\, 25\, 26\, 27\, 28\, 29 novembre 2026 – Sa
+ la Grande Samson et Dalila\nMusiche di · Camille Saint-Saëns Opéra in t
+ re atti e quattro quadri\nDirettore · Emmanuel Villaume Allestimento di p
+ roprietà del Tbilisi Opera and Ballet State Theatre\nRegia · ripresa da 
+ Zaza Agladze Adattamento della scenografia Enrico Fontana e Giuseppe Carad
+ ente Luci Stefano Gorreri Coreografia Jean Louis Grinda ripresa da Nino Oc
+ hiauri Produzione originale del Teatro dell’Opéra de Monte-Carlo:\nRegi
+ a · Jean-Louis Grinda Scene e costumi Agostino Arrivabene assistito da Fr
+ ançoise Raybaud Luci Laurent Castaingt Coreografia Eugénie Andrin Video 
+ designer BK France con la collaborazione di Demosart S.r.l. per la fornitu
+ ra del team creativo Durata 2 ore e 45 minuti\, incluso un intervallo alla
+  fine del secondo atto Black Friday Cast\nPersonaggi e interpreti · Dalil
+ a Varduhi Abrahamyan (22\, 25\, 27\, 29) / Natalia Kutateladze (26\, 28) S
+ amson Martin Muehle (22\, 25\, 27\, 29) / Sergei Polyakov (26\, 28) Le gra
+ nd prêtre Fabian Veloz (22\, 25\, 27\, 29) / Alexander Aliev (26\, 28) Ab
+ imélech Dmitry Belosselskiy Un vieillard hébreu Vittorio De Campo Un mes
+ sager philistin Alfonso Zambuto Premier philistin Samuele Di Leo Deuxième
+  philistin Diego Savini Orchestra\, Coro e Corpo di ballo del Teatro Massi
+ mo Maestro del Coro Salvatore Punturo\nDirettore · del Corpo di ballo Jea
+ n-Sébastien Colau Black Friday Dal 23 al 30 novembre si può usufruire di
+  una promozione speciale per le recite del 27 e 28 novembre : la riduzione
+  del 50% su tutti i settori e senza costi di prevendita\, fino a un massim
+ o di 2 biglietti a persona . Acquista online Scopri le altre offerte Black
+  Friday del Teatro Massimo Biglietti In vendita dal 31 ottobre 2026 [ Prez
+ zi e info biglietti ] Scarica l'argomento Galleria Cast Dalila Varduhi Abr
+ ahamyan In scena 22\, 25\, 27\, 29 Dalila Natalia Kutateladze In scena 26
+ \, 28 Samson Martin Muehle In scena 22\, 25\, 27\, 29 Samson Sergey Polyak
+ ov In scena 26\, 28 Le grand prêtre Fabian Veloz In scena 22\, 25\, 27\, 
+ 29 Le grand prêtre Alexander Aliev In scena 26\, 28 Abimélech Dmitry Bel
+ osselskiy Un vieillard hébreu Vittorio De Campo Un messager philistin Alf
+ onso Zambuto Premier Philistin Samuele Di Leo Deuxième Philistin Diego Sa
+ vini La locandina Date Date 22 Novembre 18:00 Turno Prime 25 Novembre 19:0
+ 0 Turno B 26 Novembre 18:30 Turno Opera 27 Novembre 19:00 Turno C 28 Novem
+ bre 20:00 Turno F 29 Novembre 17:30 Turno D\nhttps://www.teatromassimo.it/
+ event/samson-et-dalila/
+LOCATION:Teatro Massimo\, Piazza Verdi\, Palermo\, Italia
+URL:https://www.teatromassimo.it/event/samson-et-dalila/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Samson et Dalila
+TRIGGER;VALUE=DATE-TIME:20260826T163000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Samson et Dalila
+TRIGGER;VALUE=DATE-TIME:20261026T173000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Samson et Dalila
+TRIGGER;VALUE=DATE-TIME:20261119T173000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Samson et Dalila
+TRIGGER;VALUE=DATE-TIME:20261125T173000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Samson et Dalila – Teatro Massimo Palermo
+DTSTART:20261127T180000Z
+DTEND:20261127T204500Z
+DTSTAMP:20261226T223820Z
+UID:samson-et-dalila-2026-11-27T19:00:00+01:00@palermo-opera
+DESCRIPTION:Turno C\n 22\, 25\, 26\, 27\, 28\, 29 novembre 2026 – Sala G
+ rande Samson et Dalila\nMusiche di · Camille Saint-Saëns Opéra in tre a
+ tti e quattro quadri\nDirettore · Emmanuel Villaume Allestimento di propr
+ ietà del Tbilisi Opera and Ballet State Theatre\nRegia · ripresa da Zaza
+  Agladze Adattamento della scenografia Enrico Fontana e Giuseppe Caradente
+  Luci Stefano Gorreri Coreografia Jean Louis Grinda ripresa da Nino Ochiau
+ ri Produzione originale del Teatro dell’Opéra de Monte-Carlo:\nRegia ·
+  Jean-Louis Grinda Scene e costumi Agostino Arrivabene assistito da Franç
+ oise Raybaud Luci Laurent Castaingt Coreografia Eugénie Andrin Video desi
+ gner BK France con la collaborazione di Demosart S.r.l. per la fornitura d
+ el team creativo Durata 2 ore e 45 minuti\, incluso un intervallo alla fin
+ e del secondo atto Black Friday Cast\nPersonaggi e interpreti · Dalila Va
+ rduhi Abrahamyan (22\, 25\, 27\, 29) / Natalia Kutateladze (26\, 28) Samso
+ n Martin Muehle (22\, 25\, 27\, 29) / Sergei Polyakov (26\, 28) Le grand p
+ rêtre Fabian Veloz (22\, 25\, 27\, 29) / Alexander Aliev (26\, 28) Abimé
+ lech Dmitry Belosselskiy Un vieillard hébreu Vittorio De Campo Un message
+ r philistin Alfonso Zambuto Premier philistin Samuele Di Leo Deuxième phi
+ listin Diego Savini Orchestra\, Coro e Corpo di ballo del Teatro Massimo M
+ aestro del Coro Salvatore Punturo\nDirettore · del Corpo di ballo Jean-S
+ ébastien Colau Black Friday Dal 23 al 30 novembre si può usufruire di un
+ a promozione speciale per le recite del 27 e 28 novembre : la riduzione de
+ l 50% su tutti i settori e senza costi di prevendita\, fino a un massimo d
+ i 2 biglietti a persona . Acquista online Scopri le altre offerte Black Fr
+ iday del Teatro Massimo Biglietti In vendita dal 31 ottobre 2026 [ Prezzi 
+ e info biglietti ] Scarica l'argomento Galleria Cast Dalila Varduhi Abraha
+ myan In scena 22\, 25\, 27\, 29 Dalila Natalia Kutateladze In scena 26\, 2
+ 8 Samson Martin Muehle In scena 22\, 25\, 27\, 29 Samson Sergey Polyakov I
+ n scena 26\, 28 Le grand prêtre Fabian Veloz In scena 22\, 25\, 27\, 29 L
+ e grand prêtre Alexander Aliev In scena 26\, 28 Abimélech Dmitry Belosse
+ lskiy Un vieillard hébreu Vittorio De Campo Un messager philistin Alfonso
+  Zambuto Premier Philistin Samuele Di Leo Deuxième Philistin Diego Savini
+  La locandina Date Date 22 Novembre 18:00 Turno Prime 25 Novembre 19:00 Tu
+ rno B 26 Novembre 18:30 Turno Opera 27 Novembre 19:00 Turno C 28 Novembre 
+ 20:00 Turno F 29 Novembre 17:30 Turno D\nhttps://www.teatromassimo.it/even
+ t/samson-et-dalila/
+LOCATION:Teatro Massimo\, Piazza Verdi\, Palermo\, Italia
+URL:https://www.teatromassimo.it/event/samson-et-dalila/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Samson et Dalila
+TRIGGER;VALUE=DATE-TIME:20260827T170000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Samson et Dalila
+TRIGGER;VALUE=DATE-TIME:20261027T180000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Samson et Dalila
+TRIGGER;VALUE=DATE-TIME:20261120T180000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Samson et Dalila
+TRIGGER;VALUE=DATE-TIME:20261126T180000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Samson et Dalila – Teatro Massimo Palermo
+DTSTART:20261128T190000Z
+DTEND:20261128T214500Z
+DTSTAMP:20261226T223820Z
+UID:samson-et-dalila-2026-11-28T20:00:00+01:00@palermo-opera
+DESCRIPTION:Turno F\n 22\, 25\, 26\, 27\, 28\, 29 novembre 2026 – Sala G
+ rande Samson et Dalila\nMusiche di · Camille Saint-Saëns Opéra in tre a
+ tti e quattro quadri\nDirettore · Emmanuel Villaume Allestimento di propr
+ ietà del Tbilisi Opera and Ballet State Theatre\nRegia · ripresa da Zaza
+  Agladze Adattamento della scenografia Enrico Fontana e Giuseppe Caradente
+  Luci Stefano Gorreri Coreografia Jean Louis Grinda ripresa da Nino Ochiau
+ ri Produzione originale del Teatro dell’Opéra de Monte-Carlo:\nRegia ·
+  Jean-Louis Grinda Scene e costumi Agostino Arrivabene assistito da Franç
+ oise Raybaud Luci Laurent Castaingt Coreografia Eugénie Andrin Video desi
+ gner BK France con la collaborazione di Demosart S.r.l. per la fornitura d
+ el team creativo Durata 2 ore e 45 minuti\, incluso un intervallo alla fin
+ e del secondo atto Black Friday Cast\nPersonaggi e interpreti · Dalila Va
+ rduhi Abrahamyan (22\, 25\, 27\, 29) / Natalia Kutateladze (26\, 28) Samso
+ n Martin Muehle (22\, 25\, 27\, 29) / Sergei Polyakov (26\, 28) Le grand p
+ rêtre Fabian Veloz (22\, 25\, 27\, 29) / Alexander Aliev (26\, 28) Abimé
+ lech Dmitry Belosselskiy Un vieillard hébreu Vittorio De Campo Un message
+ r philistin Alfonso Zambuto Premier philistin Samuele Di Leo Deuxième phi
+ listin Diego Savini Orchestra\, Coro e Corpo di ballo del Teatro Massimo M
+ aestro del Coro Salvatore Punturo\nDirettore · del Corpo di ballo Jean-S
+ ébastien Colau Black Friday Dal 23 al 30 novembre si può usufruire di un
+ a promozione speciale per le recite del 27 e 28 novembre : la riduzione de
+ l 50% su tutti i settori e senza costi di prevendita\, fino a un massimo d
+ i 2 biglietti a persona . Acquista online Scopri le altre offerte Black Fr
+ iday del Teatro Massimo Biglietti In vendita dal 31 ottobre 2026 [ Prezzi 
+ e info biglietti ] Scarica l'argomento Galleria Cast Dalila Varduhi Abraha
+ myan In scena 22\, 25\, 27\, 29 Dalila Natalia Kutateladze In scena 26\, 2
+ 8 Samson Martin Muehle In scena 22\, 25\, 27\, 29 Samson Sergey Polyakov I
+ n scena 26\, 28 Le grand prêtre Fabian Veloz In scena 22\, 25\, 27\, 29 L
+ e grand prêtre Alexander Aliev In scena 26\, 28 Abimélech Dmitry Belosse
+ lskiy Un vieillard hébreu Vittorio De Campo Un messager philistin Alfonso
+  Zambuto Premier Philistin Samuele Di Leo Deuxième Philistin Diego Savini
+  La locandina Date Date 22 Novembre 18:00 Turno Prime 25 Novembre 19:00 Tu
+ rno B 26 Novembre 18:30 Turno Opera 27 Novembre 19:00 Turno C 28 Novembre 
+ 20:00 Turno F 29 Novembre 17:30 Turno D\nhttps://www.teatromassimo.it/even
+ t/samson-et-dalila/
+LOCATION:Teatro Massimo\, Piazza Verdi\, Palermo\, Italia
+URL:https://www.teatromassimo.it/event/samson-et-dalila/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Samson et Dalila
+TRIGGER;VALUE=DATE-TIME:20260828T180000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Samson et Dalila
+TRIGGER;VALUE=DATE-TIME:20261028T190000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Samson et Dalila
+TRIGGER;VALUE=DATE-TIME:20261121T190000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Samson et Dalila
+TRIGGER;VALUE=DATE-TIME:20261127T190000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Samson et Dalila – Teatro Massimo Palermo
+DTSTART:20261129T163000Z
+DTEND:20261129T191500Z
+DTSTAMP:20261226T223820Z
+UID:samson-et-dalila-2026-11-29T17:30:00+01:00@palermo-opera
+DESCRIPTION:Turno D\n 22\, 25\, 26\, 27\, 28\, 29 novembre 2026 – Sala G
+ rande Samson et Dalila\nMusiche di · Camille Saint-Saëns Opéra in tre a
+ tti e quattro quadri\nDirettore · Emmanuel Villaume Allestimento di propr
+ ietà del Tbilisi Opera and Ballet State Theatre\nRegia · ripresa da Zaza
+  Agladze Adattamento della scenografia Enrico Fontana e Giuseppe Caradente
+  Luci Stefano Gorreri Coreografia Jean Louis Grinda ripresa da Nino Ochiau
+ ri Produzione originale del Teatro dell’Opéra de Monte-Carlo:\nRegia ·
+  Jean-Louis Grinda Scene e costumi Agostino Arrivabene assistito da Franç
+ oise Raybaud Luci Laurent Castaingt Coreografia Eugénie Andrin Video desi
+ gner BK France con la collaborazione di Demosart S.r.l. per la fornitura d
+ el team creativo Durata 2 ore e 45 minuti\, incluso un intervallo alla fin
+ e del secondo atto Black Friday Cast\nPersonaggi e interpreti · Dalila Va
+ rduhi Abrahamyan (22\, 25\, 27\, 29) / Natalia Kutateladze (26\, 28) Samso
+ n Martin Muehle (22\, 25\, 27\, 29) / Sergei Polyakov (26\, 28) Le grand p
+ rêtre Fabian Veloz (22\, 25\, 27\, 29) / Alexander Aliev (26\, 28) Abimé
+ lech Dmitry Belosselskiy Un vieillard hébreu Vittorio De Campo Un message
+ r philistin Alfonso Zambuto Premier philistin Samuele Di Leo Deuxième phi
+ listin Diego Savini Orchestra\, Coro e Corpo di ballo del Teatro Massimo M
+ aestro del Coro Salvatore Punturo\nDirettore · del Corpo di ballo Jean-S
+ ébastien Colau Black Friday Dal 23 al 30 novembre si può usufruire di un
+ a promozione speciale per le recite del 27 e 28 novembre : la riduzione de
+ l 50% su tutti i settori e senza costi di prevendita\, fino a un massimo d
+ i 2 biglietti a persona . Acquista online Scopri le altre offerte Black Fr
+ iday del Teatro Massimo Biglietti In vendita dal 31 ottobre 2026 [ Prezzi 
+ e info biglietti ] Scarica l'argomento Galleria Cast Dalila Varduhi Abraha
+ myan In scena 22\, 25\, 27\, 29 Dalila Natalia Kutateladze In scena 26\, 2
+ 8 Samson Martin Muehle In scena 22\, 25\, 27\, 29 Samson Sergey Polyakov I
+ n scena 26\, 28 Le grand prêtre Fabian Veloz In scena 22\, 25\, 27\, 29 L
+ e grand prêtre Alexander Aliev In scena 26\, 28 Abimélech Dmitry Belosse
+ lskiy Un vieillard hébreu Vittorio De Campo Un messager philistin Alfonso
+  Zambuto Premier Philistin Samuele Di Leo Deuxième Philistin Diego Savini
+  La locandina Date Date 22 Novembre 18:00 Turno Prime 25 Novembre 19:00 Tu
+ rno B 26 Novembre 18:30 Turno Opera 27 Novembre 19:00 Turno C 28 Novembre 
+ 20:00 Turno F 29 Novembre 17:30 Turno D\nhttps://www.teatromassimo.it/even
+ t/samson-et-dalila/
+LOCATION:Teatro Massimo\, Piazza Verdi\, Palermo\, Italia
+URL:https://www.teatromassimo.it/event/samson-et-dalila/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Samson et Dalila
+TRIGGER;VALUE=DATE-TIME:20260829T153000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Samson et Dalila
+TRIGGER;VALUE=DATE-TIME:20261029T163000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Samson et Dalila
+TRIGGER;VALUE=DATE-TIME:20261122T163000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Samson et Dalila
+TRIGGER;VALUE=DATE-TIME:20261128T163000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Macbeth – Teatro Massimo Palermo
+DTSTART:20270205T180000Z
+DTEND:20270205T210000Z
+DTSTAMP:20261226T223820Z
+UID:macbeth-2027-02-05T19:00:00+01:00@palermo-opera
+DESCRIPTION:Turno Prime\n 5\, 7\, 9\, 11\, 13 febbraio 2027 | Sala Grande 
+ Macbeth\nMusiche di · Giuseppe Verdi Melodramma in quattro atti\nDirettor
+ e · Riccardo Muti\nRegia · Chiara Muti\nPersonaggi e interpreti · Macbe
+ th Kartal Karagedik Lady Macbeth Lidia Fridman Banco Maharram Huseynov Mac
+ duff Giovanni Sala Dama di Lady Macbeth Chiara Polese Il medico Luca Dell
+ ’Amico \nDauer geschätzt (3 Stunden).\nhttps://www.teatromassimo.it/eve
+ nt/macbeth/
+LOCATION:Teatro Massimo\, Piazza Verdi\, Palermo\, Italia
+URL:https://www.teatromassimo.it/event/macbeth/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Macbeth
+TRIGGER;VALUE=DATE-TIME:20261105T180000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Macbeth
+TRIGGER;VALUE=DATE-TIME:20270105T180000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Macbeth
+TRIGGER;VALUE=DATE-TIME:20270129T180000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Macbeth
+TRIGGER;VALUE=DATE-TIME:20270204T180000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Macbeth – Teatro Massimo Palermo
+DTSTART:20270207T163000Z
+DTEND:20270207T193000Z
+DTSTAMP:20261226T223820Z
+UID:macbeth-2027-02-07T17:30:00+01:00@palermo-opera
+DESCRIPTION:Turno D\n 5\, 7\, 9\, 11\, 13 febbraio 2027 | Sala Grande Macb
+ eth\nMusiche di · Giuseppe Verdi Melodramma in quattro atti\nDirettore ·
+  Riccardo Muti\nRegia · Chiara Muti\nPersonaggi e interpreti · Macbeth K
+ artal Karagedik Lady Macbeth Lidia Fridman Banco Maharram Huseynov Macduff
+  Giovanni Sala Dama di Lady Macbeth Chiara Polese Il medico Luca Dell’Am
+ ico \nDauer geschätzt (3 Stunden).\nhttps://www.teatromassimo.it/event/ma
+ cbeth/
+LOCATION:Teatro Massimo\, Piazza Verdi\, Palermo\, Italia
+URL:https://www.teatromassimo.it/event/macbeth/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Macbeth
+TRIGGER;VALUE=DATE-TIME:20261107T163000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Macbeth
+TRIGGER;VALUE=DATE-TIME:20270107T163000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Macbeth
+TRIGGER;VALUE=DATE-TIME:20270131T163000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Macbeth
+TRIGGER;VALUE=DATE-TIME:20270206T163000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Macbeth – Teatro Massimo Palermo
+DTSTART:20270209T180000Z
+DTEND:20270209T210000Z
+DTSTAMP:20261226T223820Z
+UID:macbeth-2027-02-09T19:00:00+01:00@palermo-opera
+DESCRIPTION:Turno B\n 5\, 7\, 9\, 11\, 13 febbraio 2027 | Sala Grande Macb
+ eth\nMusiche di · Giuseppe Verdi Melodramma in quattro atti\nDirettore ·
+  Riccardo Muti\nRegia · Chiara Muti\nPersonaggi e interpreti · Macbeth K
+ artal Karagedik Lady Macbeth Lidia Fridman Banco Maharram Huseynov Macduff
+  Giovanni Sala Dama di Lady Macbeth Chiara Polese Il medico Luca Dell’Am
+ ico \nDauer geschätzt (3 Stunden).\nhttps://www.teatromassimo.it/event/ma
+ cbeth/
+LOCATION:Teatro Massimo\, Piazza Verdi\, Palermo\, Italia
+URL:https://www.teatromassimo.it/event/macbeth/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Macbeth
+TRIGGER;VALUE=DATE-TIME:20261109T180000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Macbeth
+TRIGGER;VALUE=DATE-TIME:20270109T180000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Macbeth
+TRIGGER;VALUE=DATE-TIME:20270202T180000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Macbeth
+TRIGGER;VALUE=DATE-TIME:20270208T180000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Macbeth – Teatro Massimo Palermo
+DTSTART:20270211T180000Z
+DTEND:20270211T210000Z
+DTSTAMP:20261226T223820Z
+UID:macbeth-2027-02-11T19:00:00+01:00@palermo-opera
+DESCRIPTION:Turno C\n 5\, 7\, 9\, 11\, 13 febbraio 2027 | Sala Grande Macb
+ eth\nMusiche di · Giuseppe Verdi Melodramma in quattro atti\nDirettore ·
+  Riccardo Muti\nRegia · Chiara Muti\nPersonaggi e interpreti · Macbeth K
+ artal Karagedik Lady Macbeth Lidia Fridman Banco Maharram Huseynov Macduff
+  Giovanni Sala Dama di Lady Macbeth Chiara Polese Il medico Luca Dell’Am
+ ico \nDauer geschätzt (3 Stunden).\nhttps://www.teatromassimo.it/event/ma
+ cbeth/
+LOCATION:Teatro Massimo\, Piazza Verdi\, Palermo\, Italia
+URL:https://www.teatromassimo.it/event/macbeth/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Macbeth
+TRIGGER;VALUE=DATE-TIME:20261111T180000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Macbeth
+TRIGGER;VALUE=DATE-TIME:20270111T180000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Macbeth
+TRIGGER;VALUE=DATE-TIME:20270204T180000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Macbeth
+TRIGGER;VALUE=DATE-TIME:20270210T180000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Macbeth – Teatro Massimo Palermo
+DTSTART:20270213T180000Z
+DTEND:20270213T210000Z
+DTSTAMP:20261226T223820Z
+UID:macbeth-2027-02-13T19:00:00+01:00@palermo-opera
+DESCRIPTION:Turno E - Verdi\n 5\, 7\, 9\, 11\, 13 febbraio 2027 | Sala Gra
+ nde Macbeth\nMusiche di · Giuseppe Verdi Melodramma in quattro atti\nDire
+ ttore · Riccardo Muti\nRegia · Chiara Muti\nPersonaggi e interpreti · M
+ acbeth Kartal Karagedik Lady Macbeth Lidia Fridman Banco Maharram Huseynov
+  Macduff Giovanni Sala Dama di Lady Macbeth Chiara Polese Il medico Luca D
+ ell’Amico \nDauer geschätzt (3 Stunden).\nhttps://www.teatromassimo.it/
+ event/macbeth/
+LOCATION:Teatro Massimo\, Piazza Verdi\, Palermo\, Italia
+URL:https://www.teatromassimo.it/event/macbeth/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Macbeth
+TRIGGER;VALUE=DATE-TIME:20261113T180000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Macbeth
+TRIGGER;VALUE=DATE-TIME:20270113T180000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Macbeth
+TRIGGER;VALUE=DATE-TIME:20270206T180000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Macbeth
+TRIGGER;VALUE=DATE-TIME:20270212T180000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lucia di Lammermoor – Teatro Massimo Palermo
+DTSTART:20270305T190000Z
+DTEND:20270305T220000Z
+DTSTAMP:20261226T223820Z
+UID:lucia-di-lammermoor-2-2027-03-05T20:00:00+01:00@palermo-opera
+DESCRIPTION:Turno Prime\n 5\, 6\, 7\, 9\, 10\, 11\, 12\, 13 marzo 2027 | S
+ ala Grande Lucia di Lammermoor\nMusiche di · Gaetano Donizetti Dramma tra
+ gico in tre atti\nDirettore · Stefano Ranzani\nRegia · Lorenzo Mariani\n
+ Personaggi e interpreti · Lucia Nina Minasyan (5\, 7\, 10\, 12) / Ruth In
+ iesta (6\, 9\, 11\, 13) Edgardo Lawrence Brownlee (5\, 7\, 10\, 12) / Marc
+ o Ciaponi (6\, 9\, 11\, 13) Enrico Artur Rucinski (5\, 7\, 10\, 12) / Mark
+ us Werba (6\, 9\, 11\, 13) Raimondo George Andguladze (5\, 7\, 9\, 10\, 12
+ \, 13) / Gaetano Triscari (6\, 11) Arturo Didier Pieri Normanno Nicola Pam
+ io Alisa Valeria Tornatore \nDauer geschätzt (3 Stunden).\nhttps://www.te
+ atromassimo.it/event/lucia-di-lammermoor-2/
+LOCATION:Teatro Massimo\, Piazza Verdi\, Palermo\, Italia
+URL:https://www.teatromassimo.it/event/lucia-di-lammermoor-2/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lucia di Lammermoor
+TRIGGER;VALUE=DATE-TIME:20261205T190000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lucia di Lammermoor
+TRIGGER;VALUE=DATE-TIME:20270205T190000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lucia di Lammermoor
+TRIGGER;VALUE=DATE-TIME:20270226T190000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lucia di Lammermoor
+TRIGGER;VALUE=DATE-TIME:20270304T190000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lucia di Lammermoor – Teatro Massimo Palermo
+DTSTART:20270306T190000Z
+DTEND:20270306T220000Z
+DTSTAMP:20261226T223820Z
+UID:lucia-di-lammermoor-2-2027-03-06T20:00:00+01:00@palermo-opera
+DESCRIPTION:Turno F\n 5\, 6\, 7\, 9\, 10\, 11\, 12\, 13 marzo 2027 | Sala 
+ Grande Lucia di Lammermoor\nMusiche di · Gaetano Donizetti Dramma tragico
+  in tre atti\nDirettore · Stefano Ranzani\nRegia · Lorenzo Mariani\nPers
+ onaggi e interpreti · Lucia Nina Minasyan (5\, 7\, 10\, 12) / Ruth Iniest
+ a (6\, 9\, 11\, 13) Edgardo Lawrence Brownlee (5\, 7\, 10\, 12) / Marco Ci
+ aponi (6\, 9\, 11\, 13) Enrico Artur Rucinski (5\, 7\, 10\, 12) / Markus W
+ erba (6\, 9\, 11\, 13) Raimondo George Andguladze (5\, 7\, 9\, 10\, 12\, 1
+ 3) / Gaetano Triscari (6\, 11) Arturo Didier Pieri Normanno Nicola Pamio A
+ lisa Valeria Tornatore \nDauer geschätzt (3 Stunden).\nhttps://www.teatro
+ massimo.it/event/lucia-di-lammermoor-2/
+LOCATION:Teatro Massimo\, Piazza Verdi\, Palermo\, Italia
+URL:https://www.teatromassimo.it/event/lucia-di-lammermoor-2/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lucia di Lammermoor
+TRIGGER;VALUE=DATE-TIME:20261206T190000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lucia di Lammermoor
+TRIGGER;VALUE=DATE-TIME:20270206T190000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lucia di Lammermoor
+TRIGGER;VALUE=DATE-TIME:20270227T190000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lucia di Lammermoor
+TRIGGER;VALUE=DATE-TIME:20270305T190000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lucia di Lammermoor – Teatro Massimo Palermo
+DTSTART:20270307T163000Z
+DTEND:20270307T193000Z
+DTSTAMP:20261226T223820Z
+UID:lucia-di-lammermoor-2-2027-03-07T17:30:00+01:00@palermo-opera
+DESCRIPTION:Turno D\n 5\, 6\, 7\, 9\, 10\, 11\, 12\, 13 marzo 2027 | Sala 
+ Grande Lucia di Lammermoor\nMusiche di · Gaetano Donizetti Dramma tragico
+  in tre atti\nDirettore · Stefano Ranzani\nRegia · Lorenzo Mariani\nPers
+ onaggi e interpreti · Lucia Nina Minasyan (5\, 7\, 10\, 12) / Ruth Iniest
+ a (6\, 9\, 11\, 13) Edgardo Lawrence Brownlee (5\, 7\, 10\, 12) / Marco Ci
+ aponi (6\, 9\, 11\, 13) Enrico Artur Rucinski (5\, 7\, 10\, 12) / Markus W
+ erba (6\, 9\, 11\, 13) Raimondo George Andguladze (5\, 7\, 9\, 10\, 12\, 1
+ 3) / Gaetano Triscari (6\, 11) Arturo Didier Pieri Normanno Nicola Pamio A
+ lisa Valeria Tornatore \nDauer geschätzt (3 Stunden).\nhttps://www.teatro
+ massimo.it/event/lucia-di-lammermoor-2/
+LOCATION:Teatro Massimo\, Piazza Verdi\, Palermo\, Italia
+URL:https://www.teatromassimo.it/event/lucia-di-lammermoor-2/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lucia di Lammermoor
+TRIGGER;VALUE=DATE-TIME:20261207T163000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lucia di Lammermoor
+TRIGGER;VALUE=DATE-TIME:20270207T163000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lucia di Lammermoor
+TRIGGER;VALUE=DATE-TIME:20270228T163000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lucia di Lammermoor
+TRIGGER;VALUE=DATE-TIME:20270306T163000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lucia di Lammermoor – Teatro Massimo Palermo
+DTSTART:20270309T173000Z
+DTEND:20270309T203000Z
+DTSTAMP:20261226T223820Z
+UID:lucia-di-lammermoor-2-2027-03-09T18:30:00+01:00@palermo-opera
+DESCRIPTION:Turno Scuola 1\n 5\, 6\, 7\, 9\, 10\, 11\, 12\, 13 marzo 2027 
+ | Sala Grande Lucia di Lammermoor\nMusiche di · Gaetano Donizetti Dramma 
+ tragico in tre atti\nDirettore · Stefano Ranzani\nRegia · Lorenzo Marian
+ i\nPersonaggi e interpreti · Lucia Nina Minasyan (5\, 7\, 10\, 12) / Ruth
+  Iniesta (6\, 9\, 11\, 13) Edgardo Lawrence Brownlee (5\, 7\, 10\, 12) / M
+ arco Ciaponi (6\, 9\, 11\, 13) Enrico Artur Rucinski (5\, 7\, 10\, 12) / M
+ arkus Werba (6\, 9\, 11\, 13) Raimondo George Andguladze (5\, 7\, 9\, 10\,
+  12\, 13) / Gaetano Triscari (6\, 11) Arturo Didier Pieri Normanno Nicola 
+ Pamio Alisa Valeria Tornatore \nDauer geschätzt (3 Stunden).\nhttps://www
+ .teatromassimo.it/event/lucia-di-lammermoor-2/
+LOCATION:Teatro Massimo\, Piazza Verdi\, Palermo\, Italia
+URL:https://www.teatromassimo.it/event/lucia-di-lammermoor-2/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lucia di Lammermoor
+TRIGGER;VALUE=DATE-TIME:20261209T173000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lucia di Lammermoor
+TRIGGER;VALUE=DATE-TIME:20270209T173000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lucia di Lammermoor
+TRIGGER;VALUE=DATE-TIME:20270302T173000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lucia di Lammermoor
+TRIGGER;VALUE=DATE-TIME:20270308T173000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lucia di Lammermoor – Teatro Massimo Palermo
+DTSTART:20270310T180000Z
+DTEND:20270310T210000Z
+DTSTAMP:20261226T223820Z
+UID:lucia-di-lammermoor-2-2027-03-10T19:00:00+01:00@palermo-opera
+DESCRIPTION:Turno C\n 5\, 6\, 7\, 9\, 10\, 11\, 12\, 13 marzo 2027 | Sala 
+ Grande Lucia di Lammermoor\nMusiche di · Gaetano Donizetti Dramma tragico
+  in tre atti\nDirettore · Stefano Ranzani\nRegia · Lorenzo Mariani\nPers
+ onaggi e interpreti · Lucia Nina Minasyan (5\, 7\, 10\, 12) / Ruth Iniest
+ a (6\, 9\, 11\, 13) Edgardo Lawrence Brownlee (5\, 7\, 10\, 12) / Marco Ci
+ aponi (6\, 9\, 11\, 13) Enrico Artur Rucinski (5\, 7\, 10\, 12) / Markus W
+ erba (6\, 9\, 11\, 13) Raimondo George Andguladze (5\, 7\, 9\, 10\, 12\, 1
+ 3) / Gaetano Triscari (6\, 11) Arturo Didier Pieri Normanno Nicola Pamio A
+ lisa Valeria Tornatore \nDauer geschätzt (3 Stunden).\nhttps://www.teatro
+ massimo.it/event/lucia-di-lammermoor-2/
+LOCATION:Teatro Massimo\, Piazza Verdi\, Palermo\, Italia
+URL:https://www.teatromassimo.it/event/lucia-di-lammermoor-2/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lucia di Lammermoor
+TRIGGER;VALUE=DATE-TIME:20261210T180000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lucia di Lammermoor
+TRIGGER;VALUE=DATE-TIME:20270210T180000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lucia di Lammermoor
+TRIGGER;VALUE=DATE-TIME:20270303T180000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lucia di Lammermoor
+TRIGGER;VALUE=DATE-TIME:20270309T180000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lucia di Lammermoor – Teatro Massimo Palermo
+DTSTART:20270311T173000Z
+DTEND:20270311T203000Z
+DTSTAMP:20261226T223820Z
+UID:lucia-di-lammermoor-2-2027-03-11T18:30:00+01:00@palermo-opera
+DESCRIPTION:Turno Opera\n 5\, 6\, 7\, 9\, 10\, 11\, 12\, 13 marzo 2027 | S
+ ala Grande Lucia di Lammermoor\nMusiche di · Gaetano Donizetti Dramma tra
+ gico in tre atti\nDirettore · Stefano Ranzani\nRegia · Lorenzo Mariani\n
+ Personaggi e interpreti · Lucia Nina Minasyan (5\, 7\, 10\, 12) / Ruth In
+ iesta (6\, 9\, 11\, 13) Edgardo Lawrence Brownlee (5\, 7\, 10\, 12) / Marc
+ o Ciaponi (6\, 9\, 11\, 13) Enrico Artur Rucinski (5\, 7\, 10\, 12) / Mark
+ us Werba (6\, 9\, 11\, 13) Raimondo George Andguladze (5\, 7\, 9\, 10\, 12
+ \, 13) / Gaetano Triscari (6\, 11) Arturo Didier Pieri Normanno Nicola Pam
+ io Alisa Valeria Tornatore \nDauer geschätzt (3 Stunden).\nhttps://www.te
+ atromassimo.it/event/lucia-di-lammermoor-2/
+LOCATION:Teatro Massimo\, Piazza Verdi\, Palermo\, Italia
+URL:https://www.teatromassimo.it/event/lucia-di-lammermoor-2/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lucia di Lammermoor
+TRIGGER;VALUE=DATE-TIME:20261211T173000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lucia di Lammermoor
+TRIGGER;VALUE=DATE-TIME:20270211T173000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lucia di Lammermoor
+TRIGGER;VALUE=DATE-TIME:20270304T173000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lucia di Lammermoor
+TRIGGER;VALUE=DATE-TIME:20270310T173000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lucia di Lammermoor – Teatro Massimo Palermo
+DTSTART:20270312T180000Z
+DTEND:20270312T210000Z
+DTSTAMP:20261226T223820Z
+UID:lucia-di-lammermoor-2-2027-03-12T19:00:00+01:00@palermo-opera
+DESCRIPTION:Turno B\n 5\, 6\, 7\, 9\, 10\, 11\, 12\, 13 marzo 2027 | Sala 
+ Grande Lucia di Lammermoor\nMusiche di · Gaetano Donizetti Dramma tragico
+  in tre atti\nDirettore · Stefano Ranzani\nRegia · Lorenzo Mariani\nPers
+ onaggi e interpreti · Lucia Nina Minasyan (5\, 7\, 10\, 12) / Ruth Iniest
+ a (6\, 9\, 11\, 13) Edgardo Lawrence Brownlee (5\, 7\, 10\, 12) / Marco Ci
+ aponi (6\, 9\, 11\, 13) Enrico Artur Rucinski (5\, 7\, 10\, 12) / Markus W
+ erba (6\, 9\, 11\, 13) Raimondo George Andguladze (5\, 7\, 9\, 10\, 12\, 1
+ 3) / Gaetano Triscari (6\, 11) Arturo Didier Pieri Normanno Nicola Pamio A
+ lisa Valeria Tornatore \nDauer geschätzt (3 Stunden).\nhttps://www.teatro
+ massimo.it/event/lucia-di-lammermoor-2/
+LOCATION:Teatro Massimo\, Piazza Verdi\, Palermo\, Italia
+URL:https://www.teatromassimo.it/event/lucia-di-lammermoor-2/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lucia di Lammermoor
+TRIGGER;VALUE=DATE-TIME:20261212T180000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lucia di Lammermoor
+TRIGGER;VALUE=DATE-TIME:20270212T180000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lucia di Lammermoor
+TRIGGER;VALUE=DATE-TIME:20270305T180000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lucia di Lammermoor
+TRIGGER;VALUE=DATE-TIME:20270311T180000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lucia di Lammermoor – Teatro Massimo Palermo
+DTSTART:20270313T190000Z
+DTEND:20270313T220000Z
+DTSTAMP:20261226T223820Z
+UID:lucia-di-lammermoor-2-2027-03-13T20:00:00+01:00@palermo-opera
+DESCRIPTION:Fuori abbonamento\n 5\, 6\, 7\, 9\, 10\, 11\, 12\, 13 marzo 20
+ 27 | Sala Grande Lucia di Lammermoor\nMusiche di · Gaetano Donizetti Dram
+ ma tragico in tre atti\nDirettore · Stefano Ranzani\nRegia · Lorenzo Mar
+ iani\nPersonaggi e interpreti · Lucia Nina Minasyan (5\, 7\, 10\, 12) / R
+ uth Iniesta (6\, 9\, 11\, 13) Edgardo Lawrence Brownlee (5\, 7\, 10\, 12) 
+ / Marco Ciaponi (6\, 9\, 11\, 13) Enrico Artur Rucinski (5\, 7\, 10\, 12) 
+ / Markus Werba (6\, 9\, 11\, 13) Raimondo George Andguladze (5\, 7\, 9\, 1
+ 0\, 12\, 13) / Gaetano Triscari (6\, 11) Arturo Didier Pieri Normanno Nico
+ la Pamio Alisa Valeria Tornatore \nDauer geschätzt (3 Stunden).\nhttps://
+ www.teatromassimo.it/event/lucia-di-lammermoor-2/
+LOCATION:Teatro Massimo\, Piazza Verdi\, Palermo\, Italia
+URL:https://www.teatromassimo.it/event/lucia-di-lammermoor-2/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lucia di Lammermoor
+TRIGGER;VALUE=DATE-TIME:20261213T190000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lucia di Lammermoor
+TRIGGER;VALUE=DATE-TIME:20270213T190000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lucia di Lammermoor
+TRIGGER;VALUE=DATE-TIME:20270306T190000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lucia di Lammermoor
+TRIGGER;VALUE=DATE-TIME:20270312T190000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tosca – Teatro Massimo Palermo
+DTSTART:20270418T170000Z
+DTEND:20270418T200000Z
+DTSTAMP:20261226T223820Z
+UID:tosca-2-2027-04-18T19:00:00+02:00@palermo-opera
+DESCRIPTION:Turno Prime\n 18\, 20\, 21\, 22\, 23\, 24\, 27\, 28\, 29 april
+ e 2027 | Sala Grande Tosca\nMusiche di · Giacomo Puccini Melodramma in tr
+ e atti\nDirettore · Umberto Clerici\nRegia · Mario Pontiggia\nPersonaggi
+  e interpreti · Tosca Nicole Car (18\, 20\, 22\, 24) / Jennifer Rowley (2
+ 1\, 23\, 28) / Maria Teresa Leva (27\, 29) Cavaradossi Adam Smith (18\, 20
+ \, 22\, 24\, 28) / Eduardo Niave (21\, 23\, 27\, 29) Scarpia Alexey Markov
+  (18\, 20\, 22\, 24) / Ariunbaatar Ganbaatar (21\, 23\, 27\, 28\, 29) Ange
+ lotti Mariano Buccino Sagrestano Matteo Peirone Spoletta Alberto Profeta S
+ ciarrone Giovanni Palminteri Orchestra\, Coro e Coro di voci bianche del T
+ eatro Massimo Maestro del Coro Salvatore Punturo Allestimento del Teatro M
+ assimo Informazioni Abbonamenti RINNOVO ABBONAMENTI Turni Prime / B / C / 
+ D / F / Opera / Danza / Concerti dal 22 settembre al 13 ottobre 2026 NUOVI
+  ABBONAMENTI Turni Prime / B / C / D / F / Opera / Danza / E – Verdi / C
+ oncerti dal 16 ottobre 2026 al giorno della prima rappresentazione in abbo
+ namento [ Prezzi e info abbonamenti ] Biglietti In vendita dall’1 dicemb
+ re 2026 [ Prezzi e info biglietti ] Date Date 18 Aprile 19:00 Turno Prime 
+ 20 Aprile 19:00 Turno C 21 Aprile 18:30 Turno Scuola 1 22 Aprile 19:00 Tur
+ no B 23 Aprile 20:00 Turno F 24 Aprile 18:30 Turno D 27 Aprile 19:00 Fuori
+  abbonamento 28 Aprile 18:30 Turno Opera 29 Aprile 19:00 Fuori abbonamento
+  Acquista\nDauer geschätzt (3 Stunden).\nhttps://www.teatromassimo.it/eve
+ nt/tosca-2/
+LOCATION:Teatro Massimo\, Piazza Verdi\, Palermo\, Italia
+URL:https://www.teatromassimo.it/event/tosca-2/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tosca
+TRIGGER;VALUE=DATE-TIME:20270118T180000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tosca
+TRIGGER;VALUE=DATE-TIME:20270318T180000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tosca
+TRIGGER;VALUE=DATE-TIME:20270411T170000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tosca
+TRIGGER;VALUE=DATE-TIME:20270417T170000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tosca – Teatro Massimo Palermo
+DTSTART:20270420T170000Z
+DTEND:20270420T200000Z
+DTSTAMP:20261226T223820Z
+UID:tosca-2-2027-04-20T19:00:00+02:00@palermo-opera
+DESCRIPTION:Turno C\n 18\, 20\, 21\, 22\, 23\, 24\, 27\, 28\, 29 aprile 20
+ 27 | Sala Grande Tosca\nMusiche di · Giacomo Puccini Melodramma in tre at
+ ti\nDirettore · Umberto Clerici\nRegia · Mario Pontiggia\nPersonaggi e i
+ nterpreti · Tosca Nicole Car (18\, 20\, 22\, 24) / Jennifer Rowley (21\, 
+ 23\, 28) / Maria Teresa Leva (27\, 29) Cavaradossi Adam Smith (18\, 20\, 2
+ 2\, 24\, 28) / Eduardo Niave (21\, 23\, 27\, 29) Scarpia Alexey Markov (18
+ \, 20\, 22\, 24) / Ariunbaatar Ganbaatar (21\, 23\, 27\, 28\, 29) Angelott
+ i Mariano Buccino Sagrestano Matteo Peirone Spoletta Alberto Profeta Sciar
+ rone Giovanni Palminteri Orchestra\, Coro e Coro di voci bianche del Teatr
+ o Massimo Maestro del Coro Salvatore Punturo Allestimento del Teatro Massi
+ mo Informazioni Abbonamenti RINNOVO ABBONAMENTI Turni Prime / B / C / D / 
+ F / Opera / Danza / Concerti dal 22 settembre al 13 ottobre 2026 NUOVI ABB
+ ONAMENTI Turni Prime / B / C / D / F / Opera / Danza / E – Verdi / Conce
+ rti dal 16 ottobre 2026 al giorno della prima rappresentazione in abboname
+ nto [ Prezzi e info abbonamenti ] Biglietti In vendita dall’1 dicembre 2
+ 026 [ Prezzi e info biglietti ] Date Date 18 Aprile 19:00 Turno Prime 20 A
+ prile 19:00 Turno C 21 Aprile 18:30 Turno Scuola 1 22 Aprile 19:00 Turno B
+  23 Aprile 20:00 Turno F 24 Aprile 18:30 Turno D 27 Aprile 19:00 Fuori abb
+ onamento 28 Aprile 18:30 Turno Opera 29 Aprile 19:00 Fuori abbonamento Acq
+ uista\nDauer geschätzt (3 Stunden).\nhttps://www.teatromassimo.it/event/t
+ osca-2/
+LOCATION:Teatro Massimo\, Piazza Verdi\, Palermo\, Italia
+URL:https://www.teatromassimo.it/event/tosca-2/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tosca
+TRIGGER;VALUE=DATE-TIME:20270120T180000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tosca
+TRIGGER;VALUE=DATE-TIME:20270320T180000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tosca
+TRIGGER;VALUE=DATE-TIME:20270413T170000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tosca
+TRIGGER;VALUE=DATE-TIME:20270419T170000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tosca – Teatro Massimo Palermo
+DTSTART:20270421T163000Z
+DTEND:20270421T193000Z
+DTSTAMP:20261226T223820Z
+UID:tosca-2-2027-04-21T18:30:00+02:00@palermo-opera
+DESCRIPTION:Turno Scuola 1\n 18\, 20\, 21\, 22\, 23\, 24\, 27\, 28\, 29 ap
+ rile 2027 | Sala Grande Tosca\nMusiche di · Giacomo Puccini Melodramma in
+  tre atti\nDirettore · Umberto Clerici\nRegia · Mario Pontiggia\nPersona
+ ggi e interpreti · Tosca Nicole Car (18\, 20\, 22\, 24) / Jennifer Rowley
+  (21\, 23\, 28) / Maria Teresa Leva (27\, 29) Cavaradossi Adam Smith (18\,
+  20\, 22\, 24\, 28) / Eduardo Niave (21\, 23\, 27\, 29) Scarpia Alexey Mar
+ kov (18\, 20\, 22\, 24) / Ariunbaatar Ganbaatar (21\, 23\, 27\, 28\, 29) A
+ ngelotti Mariano Buccino Sagrestano Matteo Peirone Spoletta Alberto Profet
+ a Sciarrone Giovanni Palminteri Orchestra\, Coro e Coro di voci bianche de
+ l Teatro Massimo Maestro del Coro Salvatore Punturo Allestimento del Teatr
+ o Massimo Informazioni Abbonamenti RINNOVO ABBONAMENTI Turni Prime / B / C
+  / D / F / Opera / Danza / Concerti dal 22 settembre al 13 ottobre 2026 NU
+ OVI ABBONAMENTI Turni Prime / B / C / D / F / Opera / Danza / E – Verdi 
+ / Concerti dal 16 ottobre 2026 al giorno della prima rappresentazione in a
+ bbonamento [ Prezzi e info abbonamenti ] Biglietti In vendita dall’1 dic
+ embre 2026 [ Prezzi e info biglietti ] Date Date 18 Aprile 19:00 Turno Pri
+ me 20 Aprile 19:00 Turno C 21 Aprile 18:30 Turno Scuola 1 22 Aprile 19:00 
+ Turno B 23 Aprile 20:00 Turno F 24 Aprile 18:30 Turno D 27 Aprile 19:00 Fu
+ ori abbonamento 28 Aprile 18:30 Turno Opera 29 Aprile 19:00 Fuori abboname
+ nto Acquista\nDauer geschätzt (3 Stunden).\nhttps://www.teatromassimo.it/
+ event/tosca-2/
+LOCATION:Teatro Massimo\, Piazza Verdi\, Palermo\, Italia
+URL:https://www.teatromassimo.it/event/tosca-2/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tosca
+TRIGGER;VALUE=DATE-TIME:20270121T173000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tosca
+TRIGGER;VALUE=DATE-TIME:20270321T173000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tosca
+TRIGGER;VALUE=DATE-TIME:20270414T163000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tosca
+TRIGGER;VALUE=DATE-TIME:20270420T163000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tosca – Teatro Massimo Palermo
+DTSTART:20270422T170000Z
+DTEND:20270422T200000Z
+DTSTAMP:20261226T223820Z
+UID:tosca-2-2027-04-22T19:00:00+02:00@palermo-opera
+DESCRIPTION:Turno B\n 18\, 20\, 21\, 22\, 23\, 24\, 27\, 28\, 29 aprile 20
+ 27 | Sala Grande Tosca\nMusiche di · Giacomo Puccini Melodramma in tre at
+ ti\nDirettore · Umberto Clerici\nRegia · Mario Pontiggia\nPersonaggi e i
+ nterpreti · Tosca Nicole Car (18\, 20\, 22\, 24) / Jennifer Rowley (21\, 
+ 23\, 28) / Maria Teresa Leva (27\, 29) Cavaradossi Adam Smith (18\, 20\, 2
+ 2\, 24\, 28) / Eduardo Niave (21\, 23\, 27\, 29) Scarpia Alexey Markov (18
+ \, 20\, 22\, 24) / Ariunbaatar Ganbaatar (21\, 23\, 27\, 28\, 29) Angelott
+ i Mariano Buccino Sagrestano Matteo Peirone Spoletta Alberto Profeta Sciar
+ rone Giovanni Palminteri Orchestra\, Coro e Coro di voci bianche del Teatr
+ o Massimo Maestro del Coro Salvatore Punturo Allestimento del Teatro Massi
+ mo Informazioni Abbonamenti RINNOVO ABBONAMENTI Turni Prime / B / C / D / 
+ F / Opera / Danza / Concerti dal 22 settembre al 13 ottobre 2026 NUOVI ABB
+ ONAMENTI Turni Prime / B / C / D / F / Opera / Danza / E – Verdi / Conce
+ rti dal 16 ottobre 2026 al giorno della prima rappresentazione in abboname
+ nto [ Prezzi e info abbonamenti ] Biglietti In vendita dall’1 dicembre 2
+ 026 [ Prezzi e info biglietti ] Date Date 18 Aprile 19:00 Turno Prime 20 A
+ prile 19:00 Turno C 21 Aprile 18:30 Turno Scuola 1 22 Aprile 19:00 Turno B
+  23 Aprile 20:00 Turno F 24 Aprile 18:30 Turno D 27 Aprile 19:00 Fuori abb
+ onamento 28 Aprile 18:30 Turno Opera 29 Aprile 19:00 Fuori abbonamento Acq
+ uista\nDauer geschätzt (3 Stunden).\nhttps://www.teatromassimo.it/event/t
+ osca-2/
+LOCATION:Teatro Massimo\, Piazza Verdi\, Palermo\, Italia
+URL:https://www.teatromassimo.it/event/tosca-2/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tosca
+TRIGGER;VALUE=DATE-TIME:20270122T180000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tosca
+TRIGGER;VALUE=DATE-TIME:20270322T180000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tosca
+TRIGGER;VALUE=DATE-TIME:20270415T170000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tosca
+TRIGGER;VALUE=DATE-TIME:20270421T170000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tosca – Teatro Massimo Palermo
+DTSTART:20270423T180000Z
+DTEND:20270423T210000Z
+DTSTAMP:20261226T223820Z
+UID:tosca-2-2027-04-23T20:00:00+02:00@palermo-opera
+DESCRIPTION:Turno F\n 18\, 20\, 21\, 22\, 23\, 24\, 27\, 28\, 29 aprile 20
+ 27 | Sala Grande Tosca\nMusiche di · Giacomo Puccini Melodramma in tre at
+ ti\nDirettore · Umberto Clerici\nRegia · Mario Pontiggia\nPersonaggi e i
+ nterpreti · Tosca Nicole Car (18\, 20\, 22\, 24) / Jennifer Rowley (21\, 
+ 23\, 28) / Maria Teresa Leva (27\, 29) Cavaradossi Adam Smith (18\, 20\, 2
+ 2\, 24\, 28) / Eduardo Niave (21\, 23\, 27\, 29) Scarpia Alexey Markov (18
+ \, 20\, 22\, 24) / Ariunbaatar Ganbaatar (21\, 23\, 27\, 28\, 29) Angelott
+ i Mariano Buccino Sagrestano Matteo Peirone Spoletta Alberto Profeta Sciar
+ rone Giovanni Palminteri Orchestra\, Coro e Coro di voci bianche del Teatr
+ o Massimo Maestro del Coro Salvatore Punturo Allestimento del Teatro Massi
+ mo Informazioni Abbonamenti RINNOVO ABBONAMENTI Turni Prime / B / C / D / 
+ F / Opera / Danza / Concerti dal 22 settembre al 13 ottobre 2026 NUOVI ABB
+ ONAMENTI Turni Prime / B / C / D / F / Opera / Danza / E – Verdi / Conce
+ rti dal 16 ottobre 2026 al giorno della prima rappresentazione in abboname
+ nto [ Prezzi e info abbonamenti ] Biglietti In vendita dall’1 dicembre 2
+ 026 [ Prezzi e info biglietti ] Date Date 18 Aprile 19:00 Turno Prime 20 A
+ prile 19:00 Turno C 21 Aprile 18:30 Turno Scuola 1 22 Aprile 19:00 Turno B
+  23 Aprile 20:00 Turno F 24 Aprile 18:30 Turno D 27 Aprile 19:00 Fuori abb
+ onamento 28 Aprile 18:30 Turno Opera 29 Aprile 19:00 Fuori abbonamento Acq
+ uista\nDauer geschätzt (3 Stunden).\nhttps://www.teatromassimo.it/event/t
+ osca-2/
+LOCATION:Teatro Massimo\, Piazza Verdi\, Palermo\, Italia
+URL:https://www.teatromassimo.it/event/tosca-2/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tosca
+TRIGGER;VALUE=DATE-TIME:20270123T190000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tosca
+TRIGGER;VALUE=DATE-TIME:20270323T190000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tosca
+TRIGGER;VALUE=DATE-TIME:20270416T180000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tosca
+TRIGGER;VALUE=DATE-TIME:20270422T180000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tosca – Teatro Massimo Palermo
+DTSTART:20270424T163000Z
+DTEND:20270424T193000Z
+DTSTAMP:20261226T223820Z
+UID:tosca-2-2027-04-24T18:30:00+02:00@palermo-opera
+DESCRIPTION:Turno D\n 18\, 20\, 21\, 22\, 23\, 24\, 27\, 28\, 29 aprile 20
+ 27 | Sala Grande Tosca\nMusiche di · Giacomo Puccini Melodramma in tre at
+ ti\nDirettore · Umberto Clerici\nRegia · Mario Pontiggia\nPersonaggi e i
+ nterpreti · Tosca Nicole Car (18\, 20\, 22\, 24) / Jennifer Rowley (21\, 
+ 23\, 28) / Maria Teresa Leva (27\, 29) Cavaradossi Adam Smith (18\, 20\, 2
+ 2\, 24\, 28) / Eduardo Niave (21\, 23\, 27\, 29) Scarpia Alexey Markov (18
+ \, 20\, 22\, 24) / Ariunbaatar Ganbaatar (21\, 23\, 27\, 28\, 29) Angelott
+ i Mariano Buccino Sagrestano Matteo Peirone Spoletta Alberto Profeta Sciar
+ rone Giovanni Palminteri Orchestra\, Coro e Coro di voci bianche del Teatr
+ o Massimo Maestro del Coro Salvatore Punturo Allestimento del Teatro Massi
+ mo Informazioni Abbonamenti RINNOVO ABBONAMENTI Turni Prime / B / C / D / 
+ F / Opera / Danza / Concerti dal 22 settembre al 13 ottobre 2026 NUOVI ABB
+ ONAMENTI Turni Prime / B / C / D / F / Opera / Danza / E – Verdi / Conce
+ rti dal 16 ottobre 2026 al giorno della prima rappresentazione in abboname
+ nto [ Prezzi e info abbonamenti ] Biglietti In vendita dall’1 dicembre 2
+ 026 [ Prezzi e info biglietti ] Date Date 18 Aprile 19:00 Turno Prime 20 A
+ prile 19:00 Turno C 21 Aprile 18:30 Turno Scuola 1 22 Aprile 19:00 Turno B
+  23 Aprile 20:00 Turno F 24 Aprile 18:30 Turno D 27 Aprile 19:00 Fuori abb
+ onamento 28 Aprile 18:30 Turno Opera 29 Aprile 19:00 Fuori abbonamento Acq
+ uista\nDauer geschätzt (3 Stunden).\nhttps://www.teatromassimo.it/event/t
+ osca-2/
+LOCATION:Teatro Massimo\, Piazza Verdi\, Palermo\, Italia
+URL:https://www.teatromassimo.it/event/tosca-2/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tosca
+TRIGGER;VALUE=DATE-TIME:20270124T173000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tosca
+TRIGGER;VALUE=DATE-TIME:20270324T173000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tosca
+TRIGGER;VALUE=DATE-TIME:20270417T163000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tosca
+TRIGGER;VALUE=DATE-TIME:20270423T163000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tosca – Teatro Massimo Palermo
+DTSTART:20270427T170000Z
+DTEND:20270427T200000Z
+DTSTAMP:20261226T223820Z
+UID:tosca-2-2027-04-27T19:00:00+02:00@palermo-opera
+DESCRIPTION:Fuori abbonamento\n 18\, 20\, 21\, 22\, 23\, 24\, 27\, 28\, 29
+  aprile 2027 | Sala Grande Tosca\nMusiche di · Giacomo Puccini Melodramma
+  in tre atti\nDirettore · Umberto Clerici\nRegia · Mario Pontiggia\nPers
+ onaggi e interpreti · Tosca Nicole Car (18\, 20\, 22\, 24) / Jennifer Row
+ ley (21\, 23\, 28) / Maria Teresa Leva (27\, 29) Cavaradossi Adam Smith (1
+ 8\, 20\, 22\, 24\, 28) / Eduardo Niave (21\, 23\, 27\, 29) Scarpia Alexey 
+ Markov (18\, 20\, 22\, 24) / Ariunbaatar Ganbaatar (21\, 23\, 27\, 28\, 29
+ ) Angelotti Mariano Buccino Sagrestano Matteo Peirone Spoletta Alberto Pro
+ feta Sciarrone Giovanni Palminteri Orchestra\, Coro e Coro di voci bianche
+  del Teatro Massimo Maestro del Coro Salvatore Punturo Allestimento del Te
+ atro Massimo Informazioni Abbonamenti RINNOVO ABBONAMENTI Turni Prime / B 
+ / C / D / F / Opera / Danza / Concerti dal 22 settembre al 13 ottobre 2026
+  NUOVI ABBONAMENTI Turni Prime / B / C / D / F / Opera / Danza / E – Ver
+ di / Concerti dal 16 ottobre 2026 al giorno della prima rappresentazione i
+ n abbonamento [ Prezzi e info abbonamenti ] Biglietti In vendita dall’1 
+ dicembre 2026 [ Prezzi e info biglietti ] Date Date 18 Aprile 19:00 Turno 
+ Prime 20 Aprile 19:00 Turno C 21 Aprile 18:30 Turno Scuola 1 22 Aprile 19:
+ 00 Turno B 23 Aprile 20:00 Turno F 24 Aprile 18:30 Turno D 27 Aprile 19:00
+  Fuori abbonamento 28 Aprile 18:30 Turno Opera 29 Aprile 19:00 Fuori abbon
+ amento Acquista\nDauer geschätzt (3 Stunden).\nhttps://www.teatromassimo.
+ it/event/tosca-2/
+LOCATION:Teatro Massimo\, Piazza Verdi\, Palermo\, Italia
+URL:https://www.teatromassimo.it/event/tosca-2/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tosca
+TRIGGER;VALUE=DATE-TIME:20270127T180000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tosca
+TRIGGER;VALUE=DATE-TIME:20270327T180000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tosca
+TRIGGER;VALUE=DATE-TIME:20270420T170000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tosca
+TRIGGER;VALUE=DATE-TIME:20270426T170000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tosca – Teatro Massimo Palermo
+DTSTART:20270428T163000Z
+DTEND:20270428T193000Z
+DTSTAMP:20261226T223820Z
+UID:tosca-2-2027-04-28T18:30:00+02:00@palermo-opera
+DESCRIPTION:Turno Opera\n 18\, 20\, 21\, 22\, 23\, 24\, 27\, 28\, 29 april
+ e 2027 | Sala Grande Tosca\nMusiche di · Giacomo Puccini Melodramma in tr
+ e atti\nDirettore · Umberto Clerici\nRegia · Mario Pontiggia\nPersonaggi
+  e interpreti · Tosca Nicole Car (18\, 20\, 22\, 24) / Jennifer Rowley (2
+ 1\, 23\, 28) / Maria Teresa Leva (27\, 29) Cavaradossi Adam Smith (18\, 20
+ \, 22\, 24\, 28) / Eduardo Niave (21\, 23\, 27\, 29) Scarpia Alexey Markov
+  (18\, 20\, 22\, 24) / Ariunbaatar Ganbaatar (21\, 23\, 27\, 28\, 29) Ange
+ lotti Mariano Buccino Sagrestano Matteo Peirone Spoletta Alberto Profeta S
+ ciarrone Giovanni Palminteri Orchestra\, Coro e Coro di voci bianche del T
+ eatro Massimo Maestro del Coro Salvatore Punturo Allestimento del Teatro M
+ assimo Informazioni Abbonamenti RINNOVO ABBONAMENTI Turni Prime / B / C / 
+ D / F / Opera / Danza / Concerti dal 22 settembre al 13 ottobre 2026 NUOVI
+  ABBONAMENTI Turni Prime / B / C / D / F / Opera / Danza / E – Verdi / C
+ oncerti dal 16 ottobre 2026 al giorno della prima rappresentazione in abbo
+ namento [ Prezzi e info abbonamenti ] Biglietti In vendita dall’1 dicemb
+ re 2026 [ Prezzi e info biglietti ] Date Date 18 Aprile 19:00 Turno Prime 
+ 20 Aprile 19:00 Turno C 21 Aprile 18:30 Turno Scuola 1 22 Aprile 19:00 Tur
+ no B 23 Aprile 20:00 Turno F 24 Aprile 18:30 Turno D 27 Aprile 19:00 Fuori
+  abbonamento 28 Aprile 18:30 Turno Opera 29 Aprile 19:00 Fuori abbonamento
+  Acquista\nDauer geschätzt (3 Stunden).\nhttps://www.teatromassimo.it/eve
+ nt/tosca-2/
+LOCATION:Teatro Massimo\, Piazza Verdi\, Palermo\, Italia
+URL:https://www.teatromassimo.it/event/tosca-2/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tosca
+TRIGGER;VALUE=DATE-TIME:20270128T173000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tosca
+TRIGGER;VALUE=DATE-TIME:20270328T163000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tosca
+TRIGGER;VALUE=DATE-TIME:20270421T163000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tosca
+TRIGGER;VALUE=DATE-TIME:20270427T163000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tosca – Teatro Massimo Palermo
+DTSTART:20270429T170000Z
+DTEND:20270429T200000Z
+DTSTAMP:20261226T223820Z
+UID:tosca-2-2027-04-29T19:00:00+02:00@palermo-opera
+DESCRIPTION:Fuori abbonamento\n 18\, 20\, 21\, 22\, 23\, 24\, 27\, 28\, 29
+  aprile 2027 | Sala Grande Tosca\nMusiche di · Giacomo Puccini Melodramma
+  in tre atti\nDirettore · Umberto Clerici\nRegia · Mario Pontiggia\nPers
+ onaggi e interpreti · Tosca Nicole Car (18\, 20\, 22\, 24) / Jennifer Row
+ ley (21\, 23\, 28) / Maria Teresa Leva (27\, 29) Cavaradossi Adam Smith (1
+ 8\, 20\, 22\, 24\, 28) / Eduardo Niave (21\, 23\, 27\, 29) Scarpia Alexey 
+ Markov (18\, 20\, 22\, 24) / Ariunbaatar Ganbaatar (21\, 23\, 27\, 28\, 29
+ ) Angelotti Mariano Buccino Sagrestano Matteo Peirone Spoletta Alberto Pro
+ feta Sciarrone Giovanni Palminteri Orchestra\, Coro e Coro di voci bianche
+  del Teatro Massimo Maestro del Coro Salvatore Punturo Allestimento del Te
+ atro Massimo Informazioni Abbonamenti RINNOVO ABBONAMENTI Turni Prime / B 
+ / C / D / F / Opera / Danza / Concerti dal 22 settembre al 13 ottobre 2026
+  NUOVI ABBONAMENTI Turni Prime / B / C / D / F / Opera / Danza / E – Ver
+ di / Concerti dal 16 ottobre 2026 al giorno della prima rappresentazione i
+ n abbonamento [ Prezzi e info abbonamenti ] Biglietti In vendita dall’1 
+ dicembre 2026 [ Prezzi e info biglietti ] Date Date 18 Aprile 19:00 Turno 
+ Prime 20 Aprile 19:00 Turno C 21 Aprile 18:30 Turno Scuola 1 22 Aprile 19:
+ 00 Turno B 23 Aprile 20:00 Turno F 24 Aprile 18:30 Turno D 27 Aprile 19:00
+  Fuori abbonamento 28 Aprile 18:30 Turno Opera 29 Aprile 19:00 Fuori abbon
+ amento Acquista\nDauer geschätzt (3 Stunden).\nhttps://www.teatromassimo.
+ it/event/tosca-2/
+LOCATION:Teatro Massimo\, Piazza Verdi\, Palermo\, Italia
+URL:https://www.teatromassimo.it/event/tosca-2/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tosca
+TRIGGER;VALUE=DATE-TIME:20270129T180000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tosca
+TRIGGER;VALUE=DATE-TIME:20270329T170000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tosca
+TRIGGER;VALUE=DATE-TIME:20270422T170000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tosca
+TRIGGER;VALUE=DATE-TIME:20270428T170000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Falstaff – Teatro Massimo Palermo
+DTSTART:20270516T180000Z
+DTEND:20270516T210000Z
+DTSTAMP:20261226T223820Z
+UID:falstaff-2-2027-05-16T20:00:00+02:00@palermo-opera
+DESCRIPTION:Turno Prime\n 16\, 18\, 19\, 20\, 21\, 22\, 23 maggio 2027 | S
+ ala Grande Falstaff (celebrazioni per i 130 anni dall’inaugurazione del 
+ Teatro Massimo)\nMusiche di · Giuseppe Verdi Commedia lirica in tre atti
+ \nDirettore · Francesco Lanzillotta\nRegia · Ruggero Cappuccio\nPersonag
+ gi e interpreti · Falstaff Ambrogio Maestri (16\, 23) / Pietro Spagnoli (
+ 18\, 20\, 22) / Vincenzo Taormina (19\, 21) Alice Roberta Mantegna (16\, 1
+ 9\, 21\, 23) / Mariam Battistelli (18\, 20\, 22) Ford Markus Werba (16\, 1
+ 9\, 21\, 23) / Federico Longhi (18\, 20\, 22) Fenton Marco Ciaponi (16\, 1
+ 9\, 21\, 23) / Pietro Adaini (18\, 20\, 22) Nannetta Desirée Rancatore (1
+ 6\, 19\, 21\, 23) / Erika Pagan (18\, 20\, 22) Quickly Teresa Romano (16\,
+  19\, 21\, 23) Meg Francesca Di Sauro Dottor Cajus Matteo Macchioni Bardol
+ fo Marcello Nardis Pistola Luciano Roberti Orchestra\, Coro e Coro di voci
+  bianche del Teatro Massimo Maestro del Coro Salvatore Punturo Nuovo alles
+ timento del Teatro Massimo Informazioni Abbonamenti RINNOVO ABBONAMENTI Tu
+ rni Prime / B / C / D / F / Opera / Danza / Concerti dal 22 settembre al 1
+ 3 ottobre 2026 NUOVI ABBONAMENTI Turni Prime / B / C / D / F / Opera / Dan
+ za / E – Verdi / Concerti dal 16 ottobre 2026 al giorno della prima rapp
+ resentazione in abbonamento [ Prezzi e info abbonamenti ] Biglietti In ven
+ dita dall’1 dicembre 2026 [ Prezzi e info biglietti ] Date Date 16 Maggi
+ o 20:00 Turno Prime 18 Maggio 18:30 Turno Opera 19 Maggio 19:00 Turno B 20
+  Maggio 18:30 Turno Scuola 2 21 Maggio 19:00 Turno C 22 Maggio 19:00 Turno
+  E - Verdi 23 Maggio 18:30 Turno D Acquista\nDauer geschätzt (3 Stunden).
+ \nhttps://www.teatromassimo.it/event/falstaff-2/
+LOCATION:Teatro Massimo\, Piazza Verdi\, Palermo\, Italia
+URL:https://www.teatromassimo.it/event/falstaff-2/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Falstaff
+TRIGGER;VALUE=DATE-TIME:20270216T190000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Falstaff
+TRIGGER;VALUE=DATE-TIME:20270416T180000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Falstaff
+TRIGGER;VALUE=DATE-TIME:20270509T180000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Falstaff
+TRIGGER;VALUE=DATE-TIME:20270515T180000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Falstaff – Teatro Massimo Palermo
+DTSTART:20270518T163000Z
+DTEND:20270518T193000Z
+DTSTAMP:20261226T223820Z
+UID:falstaff-2-2027-05-18T18:30:00+02:00@palermo-opera
+DESCRIPTION:Turno Opera\n 16\, 18\, 19\, 20\, 21\, 22\, 23 maggio 2027 | S
+ ala Grande Falstaff (celebrazioni per i 130 anni dall’inaugurazione del 
+ Teatro Massimo)\nMusiche di · Giuseppe Verdi Commedia lirica in tre atti
+ \nDirettore · Francesco Lanzillotta\nRegia · Ruggero Cappuccio\nPersonag
+ gi e interpreti · Falstaff Ambrogio Maestri (16\, 23) / Pietro Spagnoli (
+ 18\, 20\, 22) / Vincenzo Taormina (19\, 21) Alice Roberta Mantegna (16\, 1
+ 9\, 21\, 23) / Mariam Battistelli (18\, 20\, 22) Ford Markus Werba (16\, 1
+ 9\, 21\, 23) / Federico Longhi (18\, 20\, 22) Fenton Marco Ciaponi (16\, 1
+ 9\, 21\, 23) / Pietro Adaini (18\, 20\, 22) Nannetta Desirée Rancatore (1
+ 6\, 19\, 21\, 23) / Erika Pagan (18\, 20\, 22) Quickly Teresa Romano (16\,
+  19\, 21\, 23) Meg Francesca Di Sauro Dottor Cajus Matteo Macchioni Bardol
+ fo Marcello Nardis Pistola Luciano Roberti Orchestra\, Coro e Coro di voci
+  bianche del Teatro Massimo Maestro del Coro Salvatore Punturo Nuovo alles
+ timento del Teatro Massimo Informazioni Abbonamenti RINNOVO ABBONAMENTI Tu
+ rni Prime / B / C / D / F / Opera / Danza / Concerti dal 22 settembre al 1
+ 3 ottobre 2026 NUOVI ABBONAMENTI Turni Prime / B / C / D / F / Opera / Dan
+ za / E – Verdi / Concerti dal 16 ottobre 2026 al giorno della prima rapp
+ resentazione in abbonamento [ Prezzi e info abbonamenti ] Biglietti In ven
+ dita dall’1 dicembre 2026 [ Prezzi e info biglietti ] Date Date 16 Maggi
+ o 20:00 Turno Prime 18 Maggio 18:30 Turno Opera 19 Maggio 19:00 Turno B 20
+  Maggio 18:30 Turno Scuola 2 21 Maggio 19:00 Turno C 22 Maggio 19:00 Turno
+  E - Verdi 23 Maggio 18:30 Turno D Acquista\nDauer geschätzt (3 Stunden).
+ \nhttps://www.teatromassimo.it/event/falstaff-2/
+LOCATION:Teatro Massimo\, Piazza Verdi\, Palermo\, Italia
+URL:https://www.teatromassimo.it/event/falstaff-2/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Falstaff
+TRIGGER;VALUE=DATE-TIME:20270218T173000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Falstaff
+TRIGGER;VALUE=DATE-TIME:20270418T163000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Falstaff
+TRIGGER;VALUE=DATE-TIME:20270511T163000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Falstaff
+TRIGGER;VALUE=DATE-TIME:20270517T163000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Falstaff – Teatro Massimo Palermo
+DTSTART:20270519T170000Z
+DTEND:20270519T200000Z
+DTSTAMP:20261226T223820Z
+UID:falstaff-2-2027-05-19T19:00:00+02:00@palermo-opera
+DESCRIPTION:Turno B\n 16\, 18\, 19\, 20\, 21\, 22\, 23 maggio 2027 | Sala 
+ Grande Falstaff (celebrazioni per i 130 anni dall’inaugurazione del Teat
+ ro Massimo)\nMusiche di · Giuseppe Verdi Commedia lirica in tre atti\nDir
+ ettore · Francesco Lanzillotta\nRegia · Ruggero Cappuccio\nPersonaggi e 
+ interpreti · Falstaff Ambrogio Maestri (16\, 23) / Pietro Spagnoli (18\, 
+ 20\, 22) / Vincenzo Taormina (19\, 21) Alice Roberta Mantegna (16\, 19\, 2
+ 1\, 23) / Mariam Battistelli (18\, 20\, 22) Ford Markus Werba (16\, 19\, 2
+ 1\, 23) / Federico Longhi (18\, 20\, 22) Fenton Marco Ciaponi (16\, 19\, 2
+ 1\, 23) / Pietro Adaini (18\, 20\, 22) Nannetta Desirée Rancatore (16\, 1
+ 9\, 21\, 23) / Erika Pagan (18\, 20\, 22) Quickly Teresa Romano (16\, 19\,
+  21\, 23) Meg Francesca Di Sauro Dottor Cajus Matteo Macchioni Bardolfo Ma
+ rcello Nardis Pistola Luciano Roberti Orchestra\, Coro e Coro di voci bian
+ che del Teatro Massimo Maestro del Coro Salvatore Punturo Nuovo allestimen
+ to del Teatro Massimo Informazioni Abbonamenti RINNOVO ABBONAMENTI Turni P
+ rime / B / C / D / F / Opera / Danza / Concerti dal 22 settembre al 13 ott
+ obre 2026 NUOVI ABBONAMENTI Turni Prime / B / C / D / F / Opera / Danza / 
+ E – Verdi / Concerti dal 16 ottobre 2026 al giorno della prima rappresen
+ tazione in abbonamento [ Prezzi e info abbonamenti ] Biglietti In vendita 
+ dall’1 dicembre 2026 [ Prezzi e info biglietti ] Date Date 16 Maggio 20:
+ 00 Turno Prime 18 Maggio 18:30 Turno Opera 19 Maggio 19:00 Turno B 20 Magg
+ io 18:30 Turno Scuola 2 21 Maggio 19:00 Turno C 22 Maggio 19:00 Turno E - 
+ Verdi 23 Maggio 18:30 Turno D Acquista\nDauer geschätzt (3 Stunden).\nhtt
+ ps://www.teatromassimo.it/event/falstaff-2/
+LOCATION:Teatro Massimo\, Piazza Verdi\, Palermo\, Italia
+URL:https://www.teatromassimo.it/event/falstaff-2/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Falstaff
+TRIGGER;VALUE=DATE-TIME:20270219T180000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Falstaff
+TRIGGER;VALUE=DATE-TIME:20270419T170000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Falstaff
+TRIGGER;VALUE=DATE-TIME:20270512T170000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Falstaff
+TRIGGER;VALUE=DATE-TIME:20270518T170000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Falstaff – Teatro Massimo Palermo
+DTSTART:20270520T163000Z
+DTEND:20270520T193000Z
+DTSTAMP:20261226T223820Z
+UID:falstaff-2-2027-05-20T18:30:00+02:00@palermo-opera
+DESCRIPTION:Turno Scuola 2\n 16\, 18\, 19\, 20\, 21\, 22\, 23 maggio 2027 
+ | Sala Grande Falstaff (celebrazioni per i 130 anni dall’inaugurazione d
+ el Teatro Massimo)\nMusiche di · Giuseppe Verdi Commedia lirica in tre at
+ ti\nDirettore · Francesco Lanzillotta\nRegia · Ruggero Cappuccio\nPerson
+ aggi e interpreti · Falstaff Ambrogio Maestri (16\, 23) / Pietro Spagnoli
+  (18\, 20\, 22) / Vincenzo Taormina (19\, 21) Alice Roberta Mantegna (16\,
+  19\, 21\, 23) / Mariam Battistelli (18\, 20\, 22) Ford Markus Werba (16\,
+  19\, 21\, 23) / Federico Longhi (18\, 20\, 22) Fenton Marco Ciaponi (16\,
+  19\, 21\, 23) / Pietro Adaini (18\, 20\, 22) Nannetta Desirée Rancatore 
+ (16\, 19\, 21\, 23) / Erika Pagan (18\, 20\, 22) Quickly Teresa Romano (16
+ \, 19\, 21\, 23) Meg Francesca Di Sauro Dottor Cajus Matteo Macchioni Bard
+ olfo Marcello Nardis Pistola Luciano Roberti Orchestra\, Coro e Coro di vo
+ ci bianche del Teatro Massimo Maestro del Coro Salvatore Punturo Nuovo all
+ estimento del Teatro Massimo Informazioni Abbonamenti RINNOVO ABBONAMENTI 
+ Turni Prime / B / C / D / F / Opera / Danza / Concerti dal 22 settembre al
+  13 ottobre 2026 NUOVI ABBONAMENTI Turni Prime / B / C / D / F / Opera / D
+ anza / E – Verdi / Concerti dal 16 ottobre 2026 al giorno della prima ra
+ ppresentazione in abbonamento [ Prezzi e info abbonamenti ] Biglietti In v
+ endita dall’1 dicembre 2026 [ Prezzi e info biglietti ] Date Date 16 Mag
+ gio 20:00 Turno Prime 18 Maggio 18:30 Turno Opera 19 Maggio 19:00 Turno B 
+ 20 Maggio 18:30 Turno Scuola 2 21 Maggio 19:00 Turno C 22 Maggio 19:00 Tur
+ no E - Verdi 23 Maggio 18:30 Turno D Acquista\nDauer geschätzt (3 Stunden
+ ).\nhttps://www.teatromassimo.it/event/falstaff-2/
+LOCATION:Teatro Massimo\, Piazza Verdi\, Palermo\, Italia
+URL:https://www.teatromassimo.it/event/falstaff-2/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Falstaff
+TRIGGER;VALUE=DATE-TIME:20270220T173000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Falstaff
+TRIGGER;VALUE=DATE-TIME:20270420T163000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Falstaff
+TRIGGER;VALUE=DATE-TIME:20270513T163000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Falstaff
+TRIGGER;VALUE=DATE-TIME:20270519T163000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Falstaff – Teatro Massimo Palermo
+DTSTART:20270521T170000Z
+DTEND:20270521T200000Z
+DTSTAMP:20261226T223820Z
+UID:falstaff-2-2027-05-21T19:00:00+02:00@palermo-opera
+DESCRIPTION:Turno C\n 16\, 18\, 19\, 20\, 21\, 22\, 23 maggio 2027 | Sala 
+ Grande Falstaff (celebrazioni per i 130 anni dall’inaugurazione del Teat
+ ro Massimo)\nMusiche di · Giuseppe Verdi Commedia lirica in tre atti\nDir
+ ettore · Francesco Lanzillotta\nRegia · Ruggero Cappuccio\nPersonaggi e 
+ interpreti · Falstaff Ambrogio Maestri (16\, 23) / Pietro Spagnoli (18\, 
+ 20\, 22) / Vincenzo Taormina (19\, 21) Alice Roberta Mantegna (16\, 19\, 2
+ 1\, 23) / Mariam Battistelli (18\, 20\, 22) Ford Markus Werba (16\, 19\, 2
+ 1\, 23) / Federico Longhi (18\, 20\, 22) Fenton Marco Ciaponi (16\, 19\, 2
+ 1\, 23) / Pietro Adaini (18\, 20\, 22) Nannetta Desirée Rancatore (16\, 1
+ 9\, 21\, 23) / Erika Pagan (18\, 20\, 22) Quickly Teresa Romano (16\, 19\,
+  21\, 23) Meg Francesca Di Sauro Dottor Cajus Matteo Macchioni Bardolfo Ma
+ rcello Nardis Pistola Luciano Roberti Orchestra\, Coro e Coro di voci bian
+ che del Teatro Massimo Maestro del Coro Salvatore Punturo Nuovo allestimen
+ to del Teatro Massimo Informazioni Abbonamenti RINNOVO ABBONAMENTI Turni P
+ rime / B / C / D / F / Opera / Danza / Concerti dal 22 settembre al 13 ott
+ obre 2026 NUOVI ABBONAMENTI Turni Prime / B / C / D / F / Opera / Danza / 
+ E – Verdi / Concerti dal 16 ottobre 2026 al giorno della prima rappresen
+ tazione in abbonamento [ Prezzi e info abbonamenti ] Biglietti In vendita 
+ dall’1 dicembre 2026 [ Prezzi e info biglietti ] Date Date 16 Maggio 20:
+ 00 Turno Prime 18 Maggio 18:30 Turno Opera 19 Maggio 19:00 Turno B 20 Magg
+ io 18:30 Turno Scuola 2 21 Maggio 19:00 Turno C 22 Maggio 19:00 Turno E - 
+ Verdi 23 Maggio 18:30 Turno D Acquista\nDauer geschätzt (3 Stunden).\nhtt
+ ps://www.teatromassimo.it/event/falstaff-2/
+LOCATION:Teatro Massimo\, Piazza Verdi\, Palermo\, Italia
+URL:https://www.teatromassimo.it/event/falstaff-2/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Falstaff
+TRIGGER;VALUE=DATE-TIME:20270221T180000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Falstaff
+TRIGGER;VALUE=DATE-TIME:20270421T170000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Falstaff
+TRIGGER;VALUE=DATE-TIME:20270514T170000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Falstaff
+TRIGGER;VALUE=DATE-TIME:20270520T170000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Falstaff – Teatro Massimo Palermo
+DTSTART:20270522T170000Z
+DTEND:20270522T200000Z
+DTSTAMP:20261226T223820Z
+UID:falstaff-2-2027-05-22T19:00:00+02:00@palermo-opera
+DESCRIPTION:Turno E - Verdi\n 16\, 18\, 19\, 20\, 21\, 22\, 23 maggio 2027
+  | Sala Grande Falstaff (celebrazioni per i 130 anni dall’inaugurazione 
+ del Teatro Massimo)\nMusiche di · Giuseppe Verdi Commedia lirica in tre a
+ tti\nDirettore · Francesco Lanzillotta\nRegia · Ruggero Cappuccio\nPerso
+ naggi e interpreti · Falstaff Ambrogio Maestri (16\, 23) / Pietro Spagnol
+ i (18\, 20\, 22) / Vincenzo Taormina (19\, 21) Alice Roberta Mantegna (16
+ \, 19\, 21\, 23) / Mariam Battistelli (18\, 20\, 22) Ford Markus Werba (16
+ \, 19\, 21\, 23) / Federico Longhi (18\, 20\, 22) Fenton Marco Ciaponi (16
+ \, 19\, 21\, 23) / Pietro Adaini (18\, 20\, 22) Nannetta Desirée Rancator
+ e (16\, 19\, 21\, 23) / Erika Pagan (18\, 20\, 22) Quickly Teresa Romano (
+ 16\, 19\, 21\, 23) Meg Francesca Di Sauro Dottor Cajus Matteo Macchioni Ba
+ rdolfo Marcello Nardis Pistola Luciano Roberti Orchestra\, Coro e Coro di 
+ voci bianche del Teatro Massimo Maestro del Coro Salvatore Punturo Nuovo a
+ llestimento del Teatro Massimo Informazioni Abbonamenti RINNOVO ABBONAMENT
+ I Turni Prime / B / C / D / F / Opera / Danza / Concerti dal 22 settembre 
+ al 13 ottobre 2026 NUOVI ABBONAMENTI Turni Prime / B / C / D / F / Opera /
+  Danza / E – Verdi / Concerti dal 16 ottobre 2026 al giorno della prima 
+ rappresentazione in abbonamento [ Prezzi e info abbonamenti ] Biglietti In
+  vendita dall’1 dicembre 2026 [ Prezzi e info biglietti ] Date Date 16 M
+ aggio 20:00 Turno Prime 18 Maggio 18:30 Turno Opera 19 Maggio 19:00 Turno 
+ B 20 Maggio 18:30 Turno Scuola 2 21 Maggio 19:00 Turno C 22 Maggio 19:00 T
+ urno E - Verdi 23 Maggio 18:30 Turno D Acquista\nDauer geschätzt (3 Stund
+ en).\nhttps://www.teatromassimo.it/event/falstaff-2/
+LOCATION:Teatro Massimo\, Piazza Verdi\, Palermo\, Italia
+URL:https://www.teatromassimo.it/event/falstaff-2/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Falstaff
+TRIGGER;VALUE=DATE-TIME:20270222T180000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Falstaff
+TRIGGER;VALUE=DATE-TIME:20270422T170000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Falstaff
+TRIGGER;VALUE=DATE-TIME:20270515T170000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Falstaff
+TRIGGER;VALUE=DATE-TIME:20270521T170000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Falstaff – Teatro Massimo Palermo
+DTSTART:20270523T163000Z
+DTEND:20270523T193000Z
+DTSTAMP:20261226T223820Z
+UID:falstaff-2-2027-05-23T18:30:00+02:00@palermo-opera
+DESCRIPTION:Turno D\n 16\, 18\, 19\, 20\, 21\, 22\, 23 maggio 2027 | Sala 
+ Grande Falstaff (celebrazioni per i 130 anni dall’inaugurazione del Teat
+ ro Massimo)\nMusiche di · Giuseppe Verdi Commedia lirica in tre atti\nDir
+ ettore · Francesco Lanzillotta\nRegia · Ruggero Cappuccio\nPersonaggi e 
+ interpreti · Falstaff Ambrogio Maestri (16\, 23) / Pietro Spagnoli (18\, 
+ 20\, 22) / Vincenzo Taormina (19\, 21) Alice Roberta Mantegna (16\, 19\, 2
+ 1\, 23) / Mariam Battistelli (18\, 20\, 22) Ford Markus Werba (16\, 19\, 2
+ 1\, 23) / Federico Longhi (18\, 20\, 22) Fenton Marco Ciaponi (16\, 19\, 2
+ 1\, 23) / Pietro Adaini (18\, 20\, 22) Nannetta Desirée Rancatore (16\, 1
+ 9\, 21\, 23) / Erika Pagan (18\, 20\, 22) Quickly Teresa Romano (16\, 19\,
+  21\, 23) Meg Francesca Di Sauro Dottor Cajus Matteo Macchioni Bardolfo Ma
+ rcello Nardis Pistola Luciano Roberti Orchestra\, Coro e Coro di voci bian
+ che del Teatro Massimo Maestro del Coro Salvatore Punturo Nuovo allestimen
+ to del Teatro Massimo Informazioni Abbonamenti RINNOVO ABBONAMENTI Turni P
+ rime / B / C / D / F / Opera / Danza / Concerti dal 22 settembre al 13 ott
+ obre 2026 NUOVI ABBONAMENTI Turni Prime / B / C / D / F / Opera / Danza / 
+ E – Verdi / Concerti dal 16 ottobre 2026 al giorno della prima rappresen
+ tazione in abbonamento [ Prezzi e info abbonamenti ] Biglietti In vendita 
+ dall’1 dicembre 2026 [ Prezzi e info biglietti ] Date Date 16 Maggio 20:
+ 00 Turno Prime 18 Maggio 18:30 Turno Opera 19 Maggio 19:00 Turno B 20 Magg
+ io 18:30 Turno Scuola 2 21 Maggio 19:00 Turno C 22 Maggio 19:00 Turno E - 
+ Verdi 23 Maggio 18:30 Turno D Acquista\nDauer geschätzt (3 Stunden).\nhtt
+ ps://www.teatromassimo.it/event/falstaff-2/
+LOCATION:Teatro Massimo\, Piazza Verdi\, Palermo\, Italia
+URL:https://www.teatromassimo.it/event/falstaff-2/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Falstaff
+TRIGGER;VALUE=DATE-TIME:20270223T173000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Falstaff
+TRIGGER;VALUE=DATE-TIME:20270423T163000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Falstaff
+TRIGGER;VALUE=DATE-TIME:20270516T163000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Falstaff
+TRIGGER;VALUE=DATE-TIME:20270522T163000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Die Zauberflöte – Teatro Massimo Palermo
+DTSTART:20270915T180000Z
+DTEND:20270915T210000Z
+DTSTAMP:20261226T223820Z
+UID:die-zauberflote-2027-09-15T20:00:00+02:00@palermo-opera
+DESCRIPTION:Turno Prime\n 15\, 16\, 17\, 18\, 19\, 21\, 22\, 23 settembre 
+ 2027 | Sala Grande Die Zauberflöte\nMusiche di · Wolfgang Amadeus Mozart
+  Singspiel in due atti progetto giovani\nDirettore · Diego Matheuz\nRegia
+  · Ludovico Rajata\nPersonaggi e interpreti · Sarastro Manuel Fuentes Re
+ gina della notte Maria Kokareva / Maria Sardaryan Papageno Markus Werba (1
+ 5\, 17\, 19\, 22) Papagena Amelie Hois \nDauer geschätzt (3 Stunden).\nht
+ tps://www.teatromassimo.it/event/die-zauberflote/
+LOCATION:Teatro Massimo\, Piazza Verdi\, Palermo\, Italia
+URL:https://www.teatromassimo.it/event/die-zauberflote/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Die Zauberflöte
+TRIGGER;VALUE=DATE-TIME:20270615T180000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Die Zauberflöte
+TRIGGER;VALUE=DATE-TIME:20270815T180000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Die Zauberflöte
+TRIGGER;VALUE=DATE-TIME:20270908T180000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Die Zauberflöte
+TRIGGER;VALUE=DATE-TIME:20270914T180000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Die Zauberflöte – Teatro Massimo Palermo
+DTSTART:20270916T163000Z
+DTEND:20270916T193000Z
+DTSTAMP:20261226T223820Z
+UID:die-zauberflote-2027-09-16T18:30:00+02:00@palermo-opera
+DESCRIPTION:Turno Opera\n 15\, 16\, 17\, 18\, 19\, 21\, 22\, 23 settembre 
+ 2027 | Sala Grande Die Zauberflöte\nMusiche di · Wolfgang Amadeus Mozart
+  Singspiel in due atti progetto giovani\nDirettore · Diego Matheuz\nRegia
+  · Ludovico Rajata\nPersonaggi e interpreti · Sarastro Manuel Fuentes Re
+ gina della notte Maria Kokareva / Maria Sardaryan Papageno Markus Werba (1
+ 5\, 17\, 19\, 22) Papagena Amelie Hois \nDauer geschätzt (3 Stunden).\nht
+ tps://www.teatromassimo.it/event/die-zauberflote/
+LOCATION:Teatro Massimo\, Piazza Verdi\, Palermo\, Italia
+URL:https://www.teatromassimo.it/event/die-zauberflote/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Die Zauberflöte
+TRIGGER;VALUE=DATE-TIME:20270616T163000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Die Zauberflöte
+TRIGGER;VALUE=DATE-TIME:20270816T163000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Die Zauberflöte
+TRIGGER;VALUE=DATE-TIME:20270909T163000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Die Zauberflöte
+TRIGGER;VALUE=DATE-TIME:20270915T163000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Die Zauberflöte – Teatro Massimo Palermo
+DTSTART:20270917T170000Z
+DTEND:20270917T200000Z
+DTSTAMP:20261226T223820Z
+UID:die-zauberflote-2027-09-17T19:00:00+02:00@palermo-opera
+DESCRIPTION:Turno C\n 15\, 16\, 17\, 18\, 19\, 21\, 22\, 23 settembre 2027
+  | Sala Grande Die Zauberflöte\nMusiche di · Wolfgang Amadeus Mozart Sin
+ gspiel in due atti progetto giovani\nDirettore · Diego Matheuz\nRegia · 
+ Ludovico Rajata\nPersonaggi e interpreti · Sarastro Manuel Fuentes Regina
+  della notte Maria Kokareva / Maria Sardaryan Papageno Markus Werba (15\, 
+ 17\, 19\, 22) Papagena Amelie Hois \nDauer geschätzt (3 Stunden).\nhttps:
+ //www.teatromassimo.it/event/die-zauberflote/
+LOCATION:Teatro Massimo\, Piazza Verdi\, Palermo\, Italia
+URL:https://www.teatromassimo.it/event/die-zauberflote/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Die Zauberflöte
+TRIGGER;VALUE=DATE-TIME:20270617T170000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Die Zauberflöte
+TRIGGER;VALUE=DATE-TIME:20270817T170000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Die Zauberflöte
+TRIGGER;VALUE=DATE-TIME:20270910T170000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Die Zauberflöte
+TRIGGER;VALUE=DATE-TIME:20270916T170000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Die Zauberflöte – Teatro Massimo Palermo
+DTSTART:20270918T180000Z
+DTEND:20270918T210000Z
+DTSTAMP:20261226T223820Z
+UID:die-zauberflote-2027-09-18T20:00:00+02:00@palermo-opera
+DESCRIPTION:Turno F\n 15\, 16\, 17\, 18\, 19\, 21\, 22\, 23 settembre 2027
+  | Sala Grande Die Zauberflöte\nMusiche di · Wolfgang Amadeus Mozart Sin
+ gspiel in due atti progetto giovani\nDirettore · Diego Matheuz\nRegia · 
+ Ludovico Rajata\nPersonaggi e interpreti · Sarastro Manuel Fuentes Regina
+  della notte Maria Kokareva / Maria Sardaryan Papageno Markus Werba (15\, 
+ 17\, 19\, 22) Papagena Amelie Hois \nDauer geschätzt (3 Stunden).\nhttps:
+ //www.teatromassimo.it/event/die-zauberflote/
+LOCATION:Teatro Massimo\, Piazza Verdi\, Palermo\, Italia
+URL:https://www.teatromassimo.it/event/die-zauberflote/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Die Zauberflöte
+TRIGGER;VALUE=DATE-TIME:20270618T180000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Die Zauberflöte
+TRIGGER;VALUE=DATE-TIME:20270818T180000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Die Zauberflöte
+TRIGGER;VALUE=DATE-TIME:20270911T180000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Die Zauberflöte
+TRIGGER;VALUE=DATE-TIME:20270917T180000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Die Zauberflöte – Teatro Massimo Palermo
+DTSTART:20270919T163000Z
+DTEND:20270919T193000Z
+DTSTAMP:20261226T223820Z
+UID:die-zauberflote-2027-09-19T18:30:00+02:00@palermo-opera
+DESCRIPTION:Turno D\n 15\, 16\, 17\, 18\, 19\, 21\, 22\, 23 settembre 2027
+  | Sala Grande Die Zauberflöte\nMusiche di · Wolfgang Amadeus Mozart Sin
+ gspiel in due atti progetto giovani\nDirettore · Diego Matheuz\nRegia · 
+ Ludovico Rajata\nPersonaggi e interpreti · Sarastro Manuel Fuentes Regina
+  della notte Maria Kokareva / Maria Sardaryan Papageno Markus Werba (15\, 
+ 17\, 19\, 22) Papagena Amelie Hois \nDauer geschätzt (3 Stunden).\nhttps:
+ //www.teatromassimo.it/event/die-zauberflote/
+LOCATION:Teatro Massimo\, Piazza Verdi\, Palermo\, Italia
+URL:https://www.teatromassimo.it/event/die-zauberflote/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Die Zauberflöte
+TRIGGER;VALUE=DATE-TIME:20270619T163000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Die Zauberflöte
+TRIGGER;VALUE=DATE-TIME:20270819T163000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Die Zauberflöte
+TRIGGER;VALUE=DATE-TIME:20270912T163000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Die Zauberflöte
+TRIGGER;VALUE=DATE-TIME:20270918T163000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Die Zauberflöte – Teatro Massimo Palermo
+DTSTART:20270921T163000Z
+DTEND:20270921T193000Z
+DTSTAMP:20261226T223820Z
+UID:die-zauberflote-2027-09-21T18:30:00+02:00@palermo-opera
+DESCRIPTION:Turno Scuola 2\n 15\, 16\, 17\, 18\, 19\, 21\, 22\, 23 settemb
+ re 2027 | Sala Grande Die Zauberflöte\nMusiche di · Wolfgang Amadeus Moz
+ art Singspiel in due atti progetto giovani\nDirettore · Diego Matheuz\nRe
+ gia · Ludovico Rajata\nPersonaggi e interpreti · Sarastro Manuel Fuentes
+  Regina della notte Maria Kokareva / Maria Sardaryan Papageno Markus Werba
+  (15\, 17\, 19\, 22) Papagena Amelie Hois \nDauer geschätzt (3 Stunden).
+ \nhttps://www.teatromassimo.it/event/die-zauberflote/
+LOCATION:Teatro Massimo\, Piazza Verdi\, Palermo\, Italia
+URL:https://www.teatromassimo.it/event/die-zauberflote/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Die Zauberflöte
+TRIGGER;VALUE=DATE-TIME:20270621T163000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Die Zauberflöte
+TRIGGER;VALUE=DATE-TIME:20270821T163000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Die Zauberflöte
+TRIGGER;VALUE=DATE-TIME:20270914T163000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Die Zauberflöte
+TRIGGER;VALUE=DATE-TIME:20270920T163000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Die Zauberflöte – Teatro Massimo Palermo
+DTSTART:20270922T170000Z
+DTEND:20270922T200000Z
+DTSTAMP:20261226T223820Z
+UID:die-zauberflote-2027-09-22T19:00:00+02:00@palermo-opera
+DESCRIPTION:Turno B\n 15\, 16\, 17\, 18\, 19\, 21\, 22\, 23 settembre 2027
+  | Sala Grande Die Zauberflöte\nMusiche di · Wolfgang Amadeus Mozart Sin
+ gspiel in due atti progetto giovani\nDirettore · Diego Matheuz\nRegia · 
+ Ludovico Rajata\nPersonaggi e interpreti · Sarastro Manuel Fuentes Regina
+  della notte Maria Kokareva / Maria Sardaryan Papageno Markus Werba (15\, 
+ 17\, 19\, 22) Papagena Amelie Hois \nDauer geschätzt (3 Stunden).\nhttps:
+ //www.teatromassimo.it/event/die-zauberflote/
+LOCATION:Teatro Massimo\, Piazza Verdi\, Palermo\, Italia
+URL:https://www.teatromassimo.it/event/die-zauberflote/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Die Zauberflöte
+TRIGGER;VALUE=DATE-TIME:20270622T170000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Die Zauberflöte
+TRIGGER;VALUE=DATE-TIME:20270822T170000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Die Zauberflöte
+TRIGGER;VALUE=DATE-TIME:20270915T170000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Die Zauberflöte
+TRIGGER;VALUE=DATE-TIME:20270921T170000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Die Zauberflöte – Teatro Massimo Palermo
+DTSTART:20270923T170000Z
+DTEND:20270923T200000Z
+DTSTAMP:20261226T223820Z
+UID:die-zauberflote-2027-09-23T19:00:00+02:00@palermo-opera
+DESCRIPTION:Fuori abbonamento\n 15\, 16\, 17\, 18\, 19\, 21\, 22\, 23 sett
+ embre 2027 | Sala Grande Die Zauberflöte\nMusiche di · Wolfgang Amadeus 
+ Mozart Singspiel in due atti progetto giovani\nDirettore · Diego Matheuz
+ \nRegia · Ludovico Rajata\nPersonaggi e interpreti · Sarastro Manuel Fue
+ ntes Regina della notte Maria Kokareva / Maria Sardaryan Papageno Markus W
+ erba (15\, 17\, 19\, 22) Papagena Amelie Hois \nDauer geschätzt (3 Stunde
+ n).\nhttps://www.teatromassimo.it/event/die-zauberflote/
+LOCATION:Teatro Massimo\, Piazza Verdi\, Palermo\, Italia
+URL:https://www.teatromassimo.it/event/die-zauberflote/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Die Zauberflöte
+TRIGGER;VALUE=DATE-TIME:20270623T170000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Die Zauberflöte
+TRIGGER;VALUE=DATE-TIME:20270823T170000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Die Zauberflöte
+TRIGGER;VALUE=DATE-TIME:20270916T170000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Die Zauberflöte
+TRIGGER;VALUE=DATE-TIME:20270922T170000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ernani – Teatro Massimo Palermo
+DTSTART:20271031T190000Z
+DTEND:20271031T220000Z
+DTSTAMP:20261226T223820Z
+UID:ernani-2-2027-10-31T20:00:00+01:00@palermo-opera
+DESCRIPTION:Turno Prime\n 31 ottobre\, 2\, 3\, 4\, 5\, 6\, 7 novembre 2027
+  | Sala Grande Ernani\nMusiche di · Giuseppe Verdi Dramma lirico in quatt
+ ro parti\nDirettore · Giacomo Sagripanti Regia\, scenografie e costumi st
+ orici di Francesco Zito Regista collaboratore Ludovico Rajata\nPersonaggi 
+ e interpreti · Elvira Pretty Yende (31\, 3\, 5\, 7) Ernani Riccardo Massi
+  (31\, 3\, 5\, 7) Don Carlo Youngjun Park (31\, 3\, 5\, 7) Silva George An
+ dguladze (31\, 2\, 3\, 5\, 7) / Manuel Fuentes Giovanna Francesca Cucuzza 
+ \nDauer geschätzt (3 Stunden).\nhttps://www.teatromassimo.it/event/ernani
+ -2/
+LOCATION:Teatro Massimo\, Piazza Verdi\, Palermo\, Italia
+URL:https://www.teatromassimo.it/event/ernani-2/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ernani
+TRIGGER;VALUE=DATE-TIME:20270731T180000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ernani
+TRIGGER;VALUE=DATE-TIME:20270930T180000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ernani
+TRIGGER;VALUE=DATE-TIME:20271024T180000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ernani
+TRIGGER;VALUE=DATE-TIME:20271030T180000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ernani – Teatro Massimo Palermo
+DTSTART:20271102T173000Z
+DTEND:20271102T203000Z
+DTSTAMP:20261226T223820Z
+UID:ernani-2-2027-11-02T18:30:00+01:00@palermo-opera
+DESCRIPTION:Turno Opera\n 31 ottobre\, 2\, 3\, 4\, 5\, 6\, 7 novembre 2027
+  | Sala Grande Ernani\nMusiche di · Giuseppe Verdi Dramma lirico in quatt
+ ro parti\nDirettore · Giacomo Sagripanti Regia\, scenografie e costumi st
+ orici di Francesco Zito Regista collaboratore Ludovico Rajata\nPersonaggi 
+ e interpreti · Elvira Pretty Yende (31\, 3\, 5\, 7) Ernani Riccardo Massi
+  (31\, 3\, 5\, 7) Don Carlo Youngjun Park (31\, 3\, 5\, 7) Silva George An
+ dguladze (31\, 2\, 3\, 5\, 7) / Manuel Fuentes Giovanna Francesca Cucuzza 
+ \nDauer geschätzt (3 Stunden).\nhttps://www.teatromassimo.it/event/ernani
+ -2/
+LOCATION:Teatro Massimo\, Piazza Verdi\, Palermo\, Italia
+URL:https://www.teatromassimo.it/event/ernani-2/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ernani
+TRIGGER;VALUE=DATE-TIME:20270802T163000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ernani
+TRIGGER;VALUE=DATE-TIME:20271002T163000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ernani
+TRIGGER;VALUE=DATE-TIME:20271026T163000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ernani
+TRIGGER;VALUE=DATE-TIME:20271101T173000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ernani – Teatro Massimo Palermo
+DTSTART:20271103T180000Z
+DTEND:20271103T210000Z
+DTSTAMP:20261226T223820Z
+UID:ernani-2-2027-11-03T19:00:00+01:00@palermo-opera
+DESCRIPTION:Turno B\n 31 ottobre\, 2\, 3\, 4\, 5\, 6\, 7 novembre 2027 | S
+ ala Grande Ernani\nMusiche di · Giuseppe Verdi Dramma lirico in quattro p
+ arti\nDirettore · Giacomo Sagripanti Regia\, scenografie e costumi storic
+ i di Francesco Zito Regista collaboratore Ludovico Rajata\nPersonaggi e in
+ terpreti · Elvira Pretty Yende (31\, 3\, 5\, 7) Ernani Riccardo Massi (31
+ \, 3\, 5\, 7) Don Carlo Youngjun Park (31\, 3\, 5\, 7) Silva George Andgul
+ adze (31\, 2\, 3\, 5\, 7) / Manuel Fuentes Giovanna Francesca Cucuzza \nDa
+ uer geschätzt (3 Stunden).\nhttps://www.teatromassimo.it/event/ernani-2/
+LOCATION:Teatro Massimo\, Piazza Verdi\, Palermo\, Italia
+URL:https://www.teatromassimo.it/event/ernani-2/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ernani
+TRIGGER;VALUE=DATE-TIME:20270803T170000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ernani
+TRIGGER;VALUE=DATE-TIME:20271003T170000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ernani
+TRIGGER;VALUE=DATE-TIME:20271027T170000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ernani
+TRIGGER;VALUE=DATE-TIME:20271102T180000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ernani – Teatro Massimo Palermo
+DTSTART:20271104T173000Z
+DTEND:20271104T203000Z
+DTSTAMP:20261226T223820Z
+UID:ernani-2-2027-11-04T18:30:00+01:00@palermo-opera
+DESCRIPTION:Turno Scuola 1\n 31 ottobre\, 2\, 3\, 4\, 5\, 6\, 7 novembre 2
+ 027 | Sala Grande Ernani\nMusiche di · Giuseppe Verdi Dramma lirico in qu
+ attro parti\nDirettore · Giacomo Sagripanti Regia\, scenografie e costumi
+  storici di Francesco Zito Regista collaboratore Ludovico Rajata\nPersonag
+ gi e interpreti · Elvira Pretty Yende (31\, 3\, 5\, 7) Ernani Riccardo Ma
+ ssi (31\, 3\, 5\, 7) Don Carlo Youngjun Park (31\, 3\, 5\, 7) Silva George
+  Andguladze (31\, 2\, 3\, 5\, 7) / Manuel Fuentes Giovanna Francesca Cucuz
+ za \nDauer geschätzt (3 Stunden).\nhttps://www.teatromassimo.it/event/ern
+ ani-2/
+LOCATION:Teatro Massimo\, Piazza Verdi\, Palermo\, Italia
+URL:https://www.teatromassimo.it/event/ernani-2/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ernani
+TRIGGER;VALUE=DATE-TIME:20270804T163000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ernani
+TRIGGER;VALUE=DATE-TIME:20271004T163000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ernani
+TRIGGER;VALUE=DATE-TIME:20271028T163000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ernani
+TRIGGER;VALUE=DATE-TIME:20271103T173000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ernani – Teatro Massimo Palermo
+DTSTART:20271105T180000Z
+DTEND:20271105T210000Z
+DTSTAMP:20261226T223820Z
+UID:ernani-2-2027-11-05T19:00:00+01:00@palermo-opera
+DESCRIPTION:Turno C\n 31 ottobre\, 2\, 3\, 4\, 5\, 6\, 7 novembre 2027 | S
+ ala Grande Ernani\nMusiche di · Giuseppe Verdi Dramma lirico in quattro p
+ arti\nDirettore · Giacomo Sagripanti Regia\, scenografie e costumi storic
+ i di Francesco Zito Regista collaboratore Ludovico Rajata\nPersonaggi e in
+ terpreti · Elvira Pretty Yende (31\, 3\, 5\, 7) Ernani Riccardo Massi (31
+ \, 3\, 5\, 7) Don Carlo Youngjun Park (31\, 3\, 5\, 7) Silva George Andgul
+ adze (31\, 2\, 3\, 5\, 7) / Manuel Fuentes Giovanna Francesca Cucuzza \nDa
+ uer geschätzt (3 Stunden).\nhttps://www.teatromassimo.it/event/ernani-2/
+LOCATION:Teatro Massimo\, Piazza Verdi\, Palermo\, Italia
+URL:https://www.teatromassimo.it/event/ernani-2/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ernani
+TRIGGER;VALUE=DATE-TIME:20270805T170000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ernani
+TRIGGER;VALUE=DATE-TIME:20271005T170000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ernani
+TRIGGER;VALUE=DATE-TIME:20271029T170000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ernani
+TRIGGER;VALUE=DATE-TIME:20271104T180000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ernani – Teatro Massimo Palermo
+DTSTART:20271106T180000Z
+DTEND:20271106T210000Z
+DTSTAMP:20261226T223820Z
+UID:ernani-2-2027-11-06T19:00:00+01:00@palermo-opera
+DESCRIPTION:Turno E - Verdi\n 31 ottobre\, 2\, 3\, 4\, 5\, 6\, 7 novembre 
+ 2027 | Sala Grande Ernani\nMusiche di · Giuseppe Verdi Dramma lirico in q
+ uattro parti\nDirettore · Giacomo Sagripanti Regia\, scenografie e costum
+ i storici di Francesco Zito Regista collaboratore Ludovico Rajata\nPersona
+ ggi e interpreti · Elvira Pretty Yende (31\, 3\, 5\, 7) Ernani Riccardo M
+ assi (31\, 3\, 5\, 7) Don Carlo Youngjun Park (31\, 3\, 5\, 7) Silva Georg
+ e Andguladze (31\, 2\, 3\, 5\, 7) / Manuel Fuentes Giovanna Francesca Cucu
+ zza \nDauer geschätzt (3 Stunden).\nhttps://www.teatromassimo.it/event/er
+ nani-2/
+LOCATION:Teatro Massimo\, Piazza Verdi\, Palermo\, Italia
+URL:https://www.teatromassimo.it/event/ernani-2/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ernani
+TRIGGER;VALUE=DATE-TIME:20270806T170000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ernani
+TRIGGER;VALUE=DATE-TIME:20271006T170000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ernani
+TRIGGER;VALUE=DATE-TIME:20271030T170000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ernani
+TRIGGER;VALUE=DATE-TIME:20271105T180000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ernani – Teatro Massimo Palermo
+DTSTART:20271107T163000Z
+DTEND:20271107T193000Z
+DTSTAMP:20261226T223820Z
+UID:ernani-2-2027-11-07T17:30:00+01:00@palermo-opera
+DESCRIPTION:Turno D\n 31 ottobre\, 2\, 3\, 4\, 5\, 6\, 7 novembre 2027 | S
+ ala Grande Ernani\nMusiche di · Giuseppe Verdi Dramma lirico in quattro p
+ arti\nDirettore · Giacomo Sagripanti Regia\, scenografie e costumi storic
+ i di Francesco Zito Regista collaboratore Ludovico Rajata\nPersonaggi e in
+ terpreti · Elvira Pretty Yende (31\, 3\, 5\, 7) Ernani Riccardo Massi (31
+ \, 3\, 5\, 7) Don Carlo Youngjun Park (31\, 3\, 5\, 7) Silva George Andgul
+ adze (31\, 2\, 3\, 5\, 7) / Manuel Fuentes Giovanna Francesca Cucuzza \nDa
+ uer geschätzt (3 Stunden).\nhttps://www.teatromassimo.it/event/ernani-2/
+LOCATION:Teatro Massimo\, Piazza Verdi\, Palermo\, Italia
+URL:https://www.teatromassimo.it/event/ernani-2/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ernani
+TRIGGER;VALUE=DATE-TIME:20270807T153000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ernani
+TRIGGER;VALUE=DATE-TIME:20271007T153000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ernani
+TRIGGER;VALUE=DATE-TIME:20271031T163000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ernani
+TRIGGER;VALUE=DATE-TIME:20271106T163000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Carmen – Teatro Massimo Palermo
+DTSTART:20271124T180000Z
+DTEND:20271124T210000Z
+DTSTAMP:20261226T223820Z
+UID:carmen-3-2027-11-24T19:00:00+01:00@palermo-opera
+DESCRIPTION:Turno Prime\n 24\, 25\, 26\, 27\, 28\, 30 novembre\, 1\, 2 dic
+ embre 2027 | Sala Grande Carmen\nMusiche di · Georges Bizet Opéra-comiqu
+ e in quattro atti\nDirettore · Renato Palumbo\nRegia · Pier Francesco Ma
+ estrini\nPersonaggi e interpreti · Carmen Judit Kutasi (24\, 26\, 28\, 1)
+  Don José Russell Thomas (24\, 26\, 28\, 1) Micäela Federica Guida (24\,
+  26\, 28\, 1) Zuniga Adriano Gramigni Orchestra\, Coro e Coro di voci bian
+ che del Teatro Massimo Maestro del Coro Salvatore Punturo Nuovo allestimen
+ to del Teatro Comunale di Bologna In coproduzione con il Teatro Massimo In
+ formazioni Abbonamenti RINNOVO ABBONAMENTI Turni Prime / B / C / D / F / O
+ pera / Danza / Concerti dal 22 settembre al 13 ottobre 2026 NUOVI ABBONAME
+ NTI Turni Prime / B / C / D / F / Opera / Danza / E – Verdi / Concerti d
+ al 16 ottobre 2026 al giorno della prima rappresentazione in abbonamento [
+  Prezzi e info abbonamenti ] Biglietti In vendita dall’1 dicembre 2026 [
+  Prezzi e info biglietti ] Date Date 24 Novembre 19:00 Turno Prime 25 Nove
+ mbre 19:00 Fuori abbonamento 26 Novembre 19:00 Turno B 27 Novembre 20:00 T
+ urno F 28 Novembre 17:30 Turno D 30 Novembre 19:00 Fuori abbonamento 1 Dic
+ embre 19:00 Turno C 2 Dicembre 18:30 Turno Scuola 2 Acquista\nDauer gesch
+ ätzt (3 Stunden).\nhttps://www.teatromassimo.it/event/carmen-3/
+LOCATION:Teatro Massimo\, Piazza Verdi\, Palermo\, Italia
+URL:https://www.teatromassimo.it/event/carmen-3/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Carmen
+TRIGGER;VALUE=DATE-TIME:20270824T170000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Carmen
+TRIGGER;VALUE=DATE-TIME:20271024T170000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Carmen
+TRIGGER;VALUE=DATE-TIME:20271117T180000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Carmen
+TRIGGER;VALUE=DATE-TIME:20271123T180000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Carmen – Teatro Massimo Palermo
+DTSTART:20271125T180000Z
+DTEND:20271125T210000Z
+DTSTAMP:20261226T223820Z
+UID:carmen-3-2027-11-25T19:00:00+01:00@palermo-opera
+DESCRIPTION:Fuori abbonamento\n 24\, 25\, 26\, 27\, 28\, 30 novembre\, 1\,
+  2 dicembre 2027 | Sala Grande Carmen\nMusiche di · Georges Bizet Opéra-
+ comique in quattro atti\nDirettore · Renato Palumbo\nRegia · Pier France
+ sco Maestrini\nPersonaggi e interpreti · Carmen Judit Kutasi (24\, 26\, 2
+ 8\, 1) Don José Russell Thomas (24\, 26\, 28\, 1) Micäela Federica Guida
+  (24\, 26\, 28\, 1) Zuniga Adriano Gramigni Orchestra\, Coro e Coro di voc
+ i bianche del Teatro Massimo Maestro del Coro Salvatore Punturo Nuovo alle
+ stimento del Teatro Comunale di Bologna In coproduzione con il Teatro Mass
+ imo Informazioni Abbonamenti RINNOVO ABBONAMENTI Turni Prime / B / C / D /
+  F / Opera / Danza / Concerti dal 22 settembre al 13 ottobre 2026 NUOVI AB
+ BONAMENTI Turni Prime / B / C / D / F / Opera / Danza / E – Verdi / Conc
+ erti dal 16 ottobre 2026 al giorno della prima rappresentazione in abbonam
+ ento [ Prezzi e info abbonamenti ] Biglietti In vendita dall’1 dicembre 
+ 2026 [ Prezzi e info biglietti ] Date Date 24 Novembre 19:00 Turno Prime 2
+ 5 Novembre 19:00 Fuori abbonamento 26 Novembre 19:00 Turno B 27 Novembre 2
+ 0:00 Turno F 28 Novembre 17:30 Turno D 30 Novembre 19:00 Fuori abbonamento
+  1 Dicembre 19:00 Turno C 2 Dicembre 18:30 Turno Scuola 2 Acquista\nDauer 
+ geschätzt (3 Stunden).\nhttps://www.teatromassimo.it/event/carmen-3/
+LOCATION:Teatro Massimo\, Piazza Verdi\, Palermo\, Italia
+URL:https://www.teatromassimo.it/event/carmen-3/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Carmen
+TRIGGER;VALUE=DATE-TIME:20270825T170000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Carmen
+TRIGGER;VALUE=DATE-TIME:20271025T170000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Carmen
+TRIGGER;VALUE=DATE-TIME:20271118T180000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Carmen
+TRIGGER;VALUE=DATE-TIME:20271124T180000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Carmen – Teatro Massimo Palermo
+DTSTART:20271126T180000Z
+DTEND:20271126T210000Z
+DTSTAMP:20261226T223820Z
+UID:carmen-3-2027-11-26T19:00:00+01:00@palermo-opera
+DESCRIPTION:Turno B\n 24\, 25\, 26\, 27\, 28\, 30 novembre\, 1\, 2 dicembr
+ e 2027 | Sala Grande Carmen\nMusiche di · Georges Bizet Opéra-comique in
+  quattro atti\nDirettore · Renato Palumbo\nRegia · Pier Francesco Maestr
+ ini\nPersonaggi e interpreti · Carmen Judit Kutasi (24\, 26\, 28\, 1) Don
+  José Russell Thomas (24\, 26\, 28\, 1) Micäela Federica Guida (24\, 26
+ \, 28\, 1) Zuniga Adriano Gramigni Orchestra\, Coro e Coro di voci bianche
+  del Teatro Massimo Maestro del Coro Salvatore Punturo Nuovo allestimento 
+ del Teatro Comunale di Bologna In coproduzione con il Teatro Massimo Infor
+ mazioni Abbonamenti RINNOVO ABBONAMENTI Turni Prime / B / C / D / F / Oper
+ a / Danza / Concerti dal 22 settembre al 13 ottobre 2026 NUOVI ABBONAMENTI
+  Turni Prime / B / C / D / F / Opera / Danza / E – Verdi / Concerti dal 
+ 16 ottobre 2026 al giorno della prima rappresentazione in abbonamento [ Pr
+ ezzi e info abbonamenti ] Biglietti In vendita dall’1 dicembre 2026 [ Pr
+ ezzi e info biglietti ] Date Date 24 Novembre 19:00 Turno Prime 25 Novembr
+ e 19:00 Fuori abbonamento 26 Novembre 19:00 Turno B 27 Novembre 20:00 Turn
+ o F 28 Novembre 17:30 Turno D 30 Novembre 19:00 Fuori abbonamento 1 Dicemb
+ re 19:00 Turno C 2 Dicembre 18:30 Turno Scuola 2 Acquista\nDauer geschätz
+ t (3 Stunden).\nhttps://www.teatromassimo.it/event/carmen-3/
+LOCATION:Teatro Massimo\, Piazza Verdi\, Palermo\, Italia
+URL:https://www.teatromassimo.it/event/carmen-3/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Carmen
+TRIGGER;VALUE=DATE-TIME:20270826T170000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Carmen
+TRIGGER;VALUE=DATE-TIME:20271026T170000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Carmen
+TRIGGER;VALUE=DATE-TIME:20271119T180000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Carmen
+TRIGGER;VALUE=DATE-TIME:20271125T180000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Carmen – Teatro Massimo Palermo
+DTSTART:20271127T190000Z
+DTEND:20271127T220000Z
+DTSTAMP:20261226T223820Z
+UID:carmen-3-2027-11-27T20:00:00+01:00@palermo-opera
+DESCRIPTION:Turno F\n 24\, 25\, 26\, 27\, 28\, 30 novembre\, 1\, 2 dicembr
+ e 2027 | Sala Grande Carmen\nMusiche di · Georges Bizet Opéra-comique in
+  quattro atti\nDirettore · Renato Palumbo\nRegia · Pier Francesco Maestr
+ ini\nPersonaggi e interpreti · Carmen Judit Kutasi (24\, 26\, 28\, 1) Don
+  José Russell Thomas (24\, 26\, 28\, 1) Micäela Federica Guida (24\, 26
+ \, 28\, 1) Zuniga Adriano Gramigni Orchestra\, Coro e Coro di voci bianche
+  del Teatro Massimo Maestro del Coro Salvatore Punturo Nuovo allestimento 
+ del Teatro Comunale di Bologna In coproduzione con il Teatro Massimo Infor
+ mazioni Abbonamenti RINNOVO ABBONAMENTI Turni Prime / B / C / D / F / Oper
+ a / Danza / Concerti dal 22 settembre al 13 ottobre 2026 NUOVI ABBONAMENTI
+  Turni Prime / B / C / D / F / Opera / Danza / E – Verdi / Concerti dal 
+ 16 ottobre 2026 al giorno della prima rappresentazione in abbonamento [ Pr
+ ezzi e info abbonamenti ] Biglietti In vendita dall’1 dicembre 2026 [ Pr
+ ezzi e info biglietti ] Date Date 24 Novembre 19:00 Turno Prime 25 Novembr
+ e 19:00 Fuori abbonamento 26 Novembre 19:00 Turno B 27 Novembre 20:00 Turn
+ o F 28 Novembre 17:30 Turno D 30 Novembre 19:00 Fuori abbonamento 1 Dicemb
+ re 19:00 Turno C 2 Dicembre 18:30 Turno Scuola 2 Acquista\nDauer geschätz
+ t (3 Stunden).\nhttps://www.teatromassimo.it/event/carmen-3/
+LOCATION:Teatro Massimo\, Piazza Verdi\, Palermo\, Italia
+URL:https://www.teatromassimo.it/event/carmen-3/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Carmen
+TRIGGER;VALUE=DATE-TIME:20270827T180000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Carmen
+TRIGGER;VALUE=DATE-TIME:20271027T180000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Carmen
+TRIGGER;VALUE=DATE-TIME:20271120T190000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Carmen
+TRIGGER;VALUE=DATE-TIME:20271126T190000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Carmen – Teatro Massimo Palermo
+DTSTART:20271128T163000Z
+DTEND:20271128T193000Z
+DTSTAMP:20261226T223820Z
+UID:carmen-3-2027-11-28T17:30:00+01:00@palermo-opera
+DESCRIPTION:Turno D\n 24\, 25\, 26\, 27\, 28\, 30 novembre\, 1\, 2 dicembr
+ e 2027 | Sala Grande Carmen\nMusiche di · Georges Bizet Opéra-comique in
+  quattro atti\nDirettore · Renato Palumbo\nRegia · Pier Francesco Maestr
+ ini\nPersonaggi e interpreti · Carmen Judit Kutasi (24\, 26\, 28\, 1) Don
+  José Russell Thomas (24\, 26\, 28\, 1) Micäela Federica Guida (24\, 26
+ \, 28\, 1) Zuniga Adriano Gramigni Orchestra\, Coro e Coro di voci bianche
+  del Teatro Massimo Maestro del Coro Salvatore Punturo Nuovo allestimento 
+ del Teatro Comunale di Bologna In coproduzione con il Teatro Massimo Infor
+ mazioni Abbonamenti RINNOVO ABBONAMENTI Turni Prime / B / C / D / F / Oper
+ a / Danza / Concerti dal 22 settembre al 13 ottobre 2026 NUOVI ABBONAMENTI
+  Turni Prime / B / C / D / F / Opera / Danza / E – Verdi / Concerti dal 
+ 16 ottobre 2026 al giorno della prima rappresentazione in abbonamento [ Pr
+ ezzi e info abbonamenti ] Biglietti In vendita dall’1 dicembre 2026 [ Pr
+ ezzi e info biglietti ] Date Date 24 Novembre 19:00 Turno Prime 25 Novembr
+ e 19:00 Fuori abbonamento 26 Novembre 19:00 Turno B 27 Novembre 20:00 Turn
+ o F 28 Novembre 17:30 Turno D 30 Novembre 19:00 Fuori abbonamento 1 Dicemb
+ re 19:00 Turno C 2 Dicembre 18:30 Turno Scuola 2 Acquista\nDauer geschätz
+ t (3 Stunden).\nhttps://www.teatromassimo.it/event/carmen-3/
+LOCATION:Teatro Massimo\, Piazza Verdi\, Palermo\, Italia
+URL:https://www.teatromassimo.it/event/carmen-3/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Carmen
+TRIGGER;VALUE=DATE-TIME:20270828T153000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Carmen
+TRIGGER;VALUE=DATE-TIME:20271028T153000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Carmen
+TRIGGER;VALUE=DATE-TIME:20271121T163000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Carmen
+TRIGGER;VALUE=DATE-TIME:20271127T163000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Carmen – Teatro Massimo Palermo
+DTSTART:20271130T180000Z
+DTEND:20271130T210000Z
+DTSTAMP:20261226T223820Z
+UID:carmen-3-2027-11-30T19:00:00+01:00@palermo-opera
+DESCRIPTION:Fuori abbonamento\n 24\, 25\, 26\, 27\, 28\, 30 novembre\, 1\,
+  2 dicembre 2027 | Sala Grande Carmen\nMusiche di · Georges Bizet Opéra-
+ comique in quattro atti\nDirettore · Renato Palumbo\nRegia · Pier France
+ sco Maestrini\nPersonaggi e interpreti · Carmen Judit Kutasi (24\, 26\, 2
+ 8\, 1) Don José Russell Thomas (24\, 26\, 28\, 1) Micäela Federica Guida
+  (24\, 26\, 28\, 1) Zuniga Adriano Gramigni Orchestra\, Coro e Coro di voc
+ i bianche del Teatro Massimo Maestro del Coro Salvatore Punturo Nuovo alle
+ stimento del Teatro Comunale di Bologna In coproduzione con il Teatro Mass
+ imo Informazioni Abbonamenti RINNOVO ABBONAMENTI Turni Prime / B / C / D /
+  F / Opera / Danza / Concerti dal 22 settembre al 13 ottobre 2026 NUOVI AB
+ BONAMENTI Turni Prime / B / C / D / F / Opera / Danza / E – Verdi / Conc
+ erti dal 16 ottobre 2026 al giorno della prima rappresentazione in abbonam
+ ento [ Prezzi e info abbonamenti ] Biglietti In vendita dall’1 dicembre 
+ 2026 [ Prezzi e info biglietti ] Date Date 24 Novembre 19:00 Turno Prime 2
+ 5 Novembre 19:00 Fuori abbonamento 26 Novembre 19:00 Turno B 27 Novembre 2
+ 0:00 Turno F 28 Novembre 17:30 Turno D 30 Novembre 19:00 Fuori abbonamento
+  1 Dicembre 19:00 Turno C 2 Dicembre 18:30 Turno Scuola 2 Acquista\nDauer 
+ geschätzt (3 Stunden).\nhttps://www.teatromassimo.it/event/carmen-3/
+LOCATION:Teatro Massimo\, Piazza Verdi\, Palermo\, Italia
+URL:https://www.teatromassimo.it/event/carmen-3/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Carmen
+TRIGGER;VALUE=DATE-TIME:20270830T170000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Carmen
+TRIGGER;VALUE=DATE-TIME:20271030T170000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Carmen
+TRIGGER;VALUE=DATE-TIME:20271123T180000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Carmen
+TRIGGER;VALUE=DATE-TIME:20271129T180000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Carmen – Teatro Massimo Palermo
+DTSTART:20271201T180000Z
+DTEND:20271201T210000Z
+DTSTAMP:20261226T223820Z
+UID:carmen-3-2027-12-01T19:00:00+01:00@palermo-opera
+DESCRIPTION:Turno C\n 24\, 25\, 26\, 27\, 28\, 30 novembre\, 1\, 2 dicembr
+ e 2027 | Sala Grande Carmen\nMusiche di · Georges Bizet Opéra-comique in
+  quattro atti\nDirettore · Renato Palumbo\nRegia · Pier Francesco Maestr
+ ini\nPersonaggi e interpreti · Carmen Judit Kutasi (24\, 26\, 28\, 1) Don
+  José Russell Thomas (24\, 26\, 28\, 1) Micäela Federica Guida (24\, 26
+ \, 28\, 1) Zuniga Adriano Gramigni Orchestra\, Coro e Coro di voci bianche
+  del Teatro Massimo Maestro del Coro Salvatore Punturo Nuovo allestimento 
+ del Teatro Comunale di Bologna In coproduzione con il Teatro Massimo Infor
+ mazioni Abbonamenti RINNOVO ABBONAMENTI Turni Prime / B / C / D / F / Oper
+ a / Danza / Concerti dal 22 settembre al 13 ottobre 2026 NUOVI ABBONAMENTI
+  Turni Prime / B / C / D / F / Opera / Danza / E – Verdi / Concerti dal 
+ 16 ottobre 2026 al giorno della prima rappresentazione in abbonamento [ Pr
+ ezzi e info abbonamenti ] Biglietti In vendita dall’1 dicembre 2026 [ Pr
+ ezzi e info biglietti ] Date Date 24 Novembre 19:00 Turno Prime 25 Novembr
+ e 19:00 Fuori abbonamento 26 Novembre 19:00 Turno B 27 Novembre 20:00 Turn
+ o F 28 Novembre 17:30 Turno D 30 Novembre 19:00 Fuori abbonamento 1 Dicemb
+ re 19:00 Turno C 2 Dicembre 18:30 Turno Scuola 2 Acquista\nDauer geschätz
+ t (3 Stunden).\nhttps://www.teatromassimo.it/event/carmen-3/
+LOCATION:Teatro Massimo\, Piazza Verdi\, Palermo\, Italia
+URL:https://www.teatromassimo.it/event/carmen-3/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Carmen
+TRIGGER;VALUE=DATE-TIME:20270901T170000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Carmen
+TRIGGER;VALUE=DATE-TIME:20271101T180000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Carmen
+TRIGGER;VALUE=DATE-TIME:20271124T180000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Carmen
+TRIGGER;VALUE=DATE-TIME:20271130T180000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Carmen – Teatro Massimo Palermo
+DTSTART:20271202T173000Z
+DTEND:20271202T203000Z
+DTSTAMP:20261226T223820Z
+UID:carmen-3-2027-12-02T18:30:00+01:00@palermo-opera
+DESCRIPTION:Turno Scuola 2\n 24\, 25\, 26\, 27\, 28\, 30 novembre\, 1\, 2 
+ dicembre 2027 | Sala Grande Carmen\nMusiche di · Georges Bizet Opéra-com
+ ique in quattro atti\nDirettore · Renato Palumbo\nRegia · Pier Francesco
+  Maestrini\nPersonaggi e interpreti · Carmen Judit Kutasi (24\, 26\, 28\,
+  1) Don José Russell Thomas (24\, 26\, 28\, 1) Micäela Federica Guida (2
+ 4\, 26\, 28\, 1) Zuniga Adriano Gramigni Orchestra\, Coro e Coro di voci b
+ ianche del Teatro Massimo Maestro del Coro Salvatore Punturo Nuovo allesti
+ mento del Teatro Comunale di Bologna In coproduzione con il Teatro Massimo
+  Informazioni Abbonamenti RINNOVO ABBONAMENTI Turni Prime / B / C / D / F 
+ / Opera / Danza / Concerti dal 22 settembre al 13 ottobre 2026 NUOVI ABBON
+ AMENTI Turni Prime / B / C / D / F / Opera / Danza / E – Verdi / Concert
+ i dal 16 ottobre 2026 al giorno della prima rappresentazione in abbonament
+ o [ Prezzi e info abbonamenti ] Biglietti In vendita dall’1 dicembre 202
+ 6 [ Prezzi e info biglietti ] Date Date 24 Novembre 19:00 Turno Prime 25 N
+ ovembre 19:00 Fuori abbonamento 26 Novembre 19:00 Turno B 27 Novembre 20:0
+ 0 Turno F 28 Novembre 17:30 Turno D 30 Novembre 19:00 Fuori abbonamento 1 
+ Dicembre 19:00 Turno C 2 Dicembre 18:30 Turno Scuola 2 Acquista\nDauer ges
+ chätzt (3 Stunden).\nhttps://www.teatromassimo.it/event/carmen-3/
+LOCATION:Teatro Massimo\, Piazza Verdi\, Palermo\, Italia
+URL:https://www.teatromassimo.it/event/carmen-3/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Carmen
+TRIGGER;VALUE=DATE-TIME:20270902T163000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Carmen
+TRIGGER;VALUE=DATE-TIME:20271102T173000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Carmen
+TRIGGER;VALUE=DATE-TIME:20271125T173000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Carmen
+TRIGGER;VALUE=DATE-TIME:20271201T173000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

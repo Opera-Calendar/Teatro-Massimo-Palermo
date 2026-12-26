@@ -1,0 +1,77 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Opera Schedules//Palermo//DE
+X-WR-CALNAME:Teatro Massimo Palermo – Vorverkauf
+BEGIN:VEVENT
+SUMMARY:Vorverkauf · Samson et Dalila – Teatro Massimo Palermo
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+DTSTAMP:20261226T223820Z
+UID:biglietteria-2026-10-31@palermo-opera
+DESCRIPTION:Uhrzeit offen\nSamson et Dalila https://www.teatromassimo.it/e
+ vent/samson-et-dalila/\nhttps://www.teatromassimo.it/biglietteria/
+LOCATION:Teatro Massimo\, Piazza Verdi\, Palermo\, Italia
+URL:https://www.teatromassimo.it/biglietteria/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vorverkauf · Samson et Dalila
+TRIGGER;VALUE=DATE-TIME:20260731T070000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vorverkauf · Samson et Dalila
+TRIGGER;VALUE=DATE-TIME:20260930T070000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vorverkauf · Samson et Dalila
+TRIGGER;VALUE=DATE-TIME:20261024T070000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vorverkauf · Samson et Dalila
+TRIGGER;VALUE=DATE-TIME:20261030T080000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Vorverkauf · Carmen\, Die Zauberflöte\, Ernani\, Falstaff\, Luci
+ a di Lammermoor\, Macbeth\, Tosca – Teatro Massimo Palermo
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+DTSTAMP:20261226T223820Z
+UID:biglietteria-2026-12-01@palermo-opera
+DESCRIPTION:Uhrzeit offen\nCarmen https://www.teatromassimo.it/event/carme
+ n-3/\nDie Zauberflöte https://www.teatromassimo.it/event/die-zauberflote/
+ \nErnani https://www.teatromassimo.it/event/ernani-2/\nFalstaff https://ww
+ w.teatromassimo.it/event/falstaff-2/\nLucia di Lammermoor https://www.teat
+ romassimo.it/event/lucia-di-lammermoor-2/\nMacbeth https://www.teatromassi
+ mo.it/event/macbeth/\nTosca https://www.teatromassimo.it/event/tosca-2/\nh
+ ttps://www.teatromassimo.it/biglietteria/
+LOCATION:Teatro Massimo\, Piazza Verdi\, Palermo\, Italia
+URL:https://www.teatromassimo.it/biglietteria/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vorverkauf · Carmen\, Die Zauberflöte\, Ernani\, Falstaff\, 
+ Lucia di Lammermoor\, Macbeth\, Tosca
+TRIGGER;VALUE=DATE-TIME:20260901T070000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vorverkauf · Carmen\, Die Zauberflöte\, Ernani\, Falstaff\, 
+ Lucia di Lammermoor\, Macbeth\, Tosca
+TRIGGER;VALUE=DATE-TIME:20261101T080000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vorverkauf · Carmen\, Die Zauberflöte\, Ernani\, Falstaff\, 
+ Lucia di Lammermoor\, Macbeth\, Tosca
+TRIGGER;VALUE=DATE-TIME:20261124T080000Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vorverkauf · Carmen\, Die Zauberflöte\, Ernani\, Falstaff\, 
+ Lucia di Lammermoor\, Macbeth\, Tosca
+TRIGGER;VALUE=DATE-TIME:20261130T080000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR
