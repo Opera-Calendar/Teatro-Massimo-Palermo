@@ -1,0 +1,129 @@
+name: Palermo
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/palermo.yml']
+  schedule:
+    - cron: '27 5 * * *'
+permissions:
+  contents: write
+concurrency: palermo
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests beautifulsoup4 icalendar python-dateutil
+      - shell: python
+        run: |
+          import re, requests, os
+          from pathlib import Path
+          from datetime import datetime, timedelta, timezone
+          from zoneinfo import ZoneInfo
+          from bs4 import BeautifulSoup
+          from icalendar import Calendar, Event, Alarm
+          from dateutil.relativedelta import relativedelta
+          from collections import defaultdict
+          from requests.adapters import HTTPAdapter
+          from urllib3.util.retry import Retry
+          base='https://www.teatromassimo.it/'
+          session=requests.Session()
+          session.mount('https://',HTTPAdapter(max_retries=Retry(total=3,backoff_factor=2,status_forcelist=[429,500,502,503,504])))
+          def page(url):
+              if os.getenv('FIXTURE'):
+                  f=Path('season' if 'stagione' in url else url.rstrip('/').split('/')[-1])
+                  if not f.exists(): return None
+                  data=f.read_bytes()
+              else:
+                  r=session.get(url,timeout=40)
+                  r.raise_for_status()
+                  data=r.content
+              return BeautifulSoup(data,'html.parser',from_encoding='utf-8')
+          months='- gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre'.split()
+          rome=ZoneInfo('Europe/Rome')
+          utc=timezone.utc
+          feeds={'palermo':'Opern','palermo-sales':'Vorverkauf'}
+          sales=defaultdict(dict)
+          events={k:{} for k in feeds}
+          def add(key,start,name,notes,url,minutes=0):
+              e=Event()
+              uid=url.rstrip('/').split('/')[-1]+'-'+start.isoformat()+'@palermo-opera'
+              e.add('uid',uid)
+              e.add('summary',name+' – Teatro Massimo Palermo')
+              e.add('location','Teatro Massimo, Piazza Verdi, Palermo, Italia')
+              e.add('url',url)
+              e.add('description',notes+'\n'+url)
+              timed=isinstance(start,datetime)
+              e.add('dtstart',start.astimezone(utc) if timed else start)
+              e.add('dtend',(start+timedelta(minutes=minutes)).astimezone(utc) if timed else start+timedelta(days=1))
+              for delta in [relativedelta(months=3),relativedelta(months=1),timedelta(days=7),timedelta(days=1)]:
+                  a=Alarm()
+                  a.add('action','DISPLAY')
+                  a.add('description',name)
+                  ref=start if timed else datetime.combine(start,datetime.min.time(),rome).replace(hour=9)
+                  a.add('trigger',(ref-delta).astimezone(utc))
+                  a['trigger'].params['VALUE']='DATE-TIME'
+                  e.add_component(a)
+              events[key][uid]=e
+          seasons={base+'la-stagione-2026-27/'}
+          if not os.getenv('FIXTURE'):
+              seasons.update(a['href'] for a in page(base).select('a[href]') if re.fullmatch(base+r'la-stagione-20\d\d-\d{2,4}/',a['href']))
+          urls=set()
+          for season in seasons:
+              urls.update(a['href'] for a in page(season).select('main a[href]') if a['href'].startswith(base+'event/'))
+          for url in sorted(urls):
+              soup=page(url)
+              if soup is None: continue
+              s=soup.main
+              full=s.get_text(' ',strip=True)
+              if not re.search(r'/\s*Opere\b',full[:80]): continue
+              title=s.h1.get_text(' ',strip=True)
+              details=full.split('Lo spettacolo')[2].split('Abbonamenti e Biglietti')[0]
+              year=int(re.search(r'20\d{2}',details[:120])[0])
+              duration=re.search(r'Durata:\s*(\d+) minuti',full)
+              sale=re.search(r'in vendita da (\d+/\d+/\d{4})',full)
+              if sale: sales[datetime.strptime(sale[1],'%d/%m/%Y').date()][title]=url
+              notes=re.split(r'Orchestra e Coro del Teatro Massimo',details)[0]
+              notes=re.sub(r'\s+(Direttore|Regia|Personaggi e interpreti|Musiche di) ',r'\n\1 · ',notes)
+              if not duration: notes+='\nDauer geschätzt (3 Stunden).'
+              rows=s.select('li.replica')
+              if not rows: raise ValueError(url)
+              for row in rows:
+                  day,month,h,m,turn=re.match(r'(\d+)\s+(\w+)\s+(\d+):(\d+)\s*(.*)',row.get_text(' ',strip=True)).groups()
+                  start=datetime(year,months.index(month.lower()),int(day),int(h),int(m),tzinfo=rome)
+                  add('palermo',start,title,turn+'\n'+notes,url,int(duration[1]) if duration else 180)
+              print(title,len(rows),year)
+          for day,items in sales.items():
+              add('palermo-sales',day,'Vorverkauf · '+', '.join(items),'Uhrzeit offen\n'+'\n'.join(t+' '+u for t,u in items.items()),base+'biglietteria/')
+          for key,label in feeds.items():
+              path=Path(key+'.ics')
+              old={str(e['uid']):e for e in Calendar.from_ical(path.read_bytes()).walk('VEVENT')} if path.exists() else {}
+              cal=Calendar()
+              cal.add('version','2.0')
+              cal.add('prodid','-//Opera Schedules//Palermo//DE')
+              cal.add('x-wr-calname','Teatro Massimo Palermo – '+label)
+              if not events[key] or len(events[key])<len(old)*0.8: raise ValueError('Incomplete '+key)
+              for uid,e in sorted(events[key].items(),key=lambda pair:pair[1].decoded('dtstart')):
+                  prev=old.get(uid)
+                  e.add('dtstamp',prev.decoded('dtstamp') if prev else datetime.now(utc))
+                  if prev and prev.to_ical()!=e.to_ical():
+                      del e['dtstamp']
+                      e.add('dtstamp',datetime.now(utc))
+                  cal.add_component(e)
+              data=cal.to_ical()
+              assert len(Calendar.from_ical(data).walk('VALARM'))==4*len(events[key])
+              path.write_bytes(data)
+              print(key,len(events[key]))
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add palermo.ics palermo-sales.ics
+          git diff --cached --quiet || (git commit -m "Update Palermo" && git push)
+          for file in palermo.ics palermo-sales.ics; do
+            echo "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/$GITHUB_REF_NAME/$file" >> "$GITHUB_STEP_SUMMARY"
+            echo >> "$GITHUB_STEP_SUMMARY"
+          done
